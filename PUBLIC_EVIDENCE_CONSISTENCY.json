@@ -1,0 +1,373 @@
+{
+ "schema": "cain42.frontier.convergence.v1",
+ "generated_at": "2026-11-29T01:22:15Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "studies": [
+  "CLR",
+  "GTX",
+  "FRJ"
+ ],
+ "checks_passed": 51,
+ "checks_total": 51,
+ "all_converged": true,
+ "rows": [
+  {
+   "check": "local_homepage_block",
+   "site": "clawx",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "local_claim",
+   "site": "clawx",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "page_200",
+   "site": "cainstudio",
+   "study": "CLR",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "cainstudio",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "cainstudio",
+   "study": "CLR",
+   "ok": true,
+   "detail": "CONTINUAL_GOVERNED_MEMORY_SUPPORTED OMEGA-000000871"
+  },
+  {
+   "check": "page_200",
+   "site": "mcpgate",
+   "study": "CLR",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "mcpgate",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "mcpgate",
+   "study": "CLR",
+   "ok": true,
+   "detail": "CONTINUAL_GOVERNED_MEMORY_SUPPORTED OMEGA-000000871"
+  },
+  {
+   "check": "page_200",
+   "site": "clawx",
+   "study": "CLR",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "clawx",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "clawx",
+   "study": "CLR",
+   "ok": true,
+   "detail": "CONTINUAL_GOVERNED_MEMORY_SUPPORTED OMEGA-000000871"
+  },
+  {
+   "check": "page_200",
+   "site": "hf",
+   "study": "CLR",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "hf",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "hf",
+   "study": "CLR",
+   "ok": true,
+   "detail": "CONTINUAL_GOVERNED_MEMORY_SUPPORTED OMEGA-000000871"
+  },
+  {
+   "check": "homepage_block",
+   "site": "cainstudio",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "homepage_block",
+   "site": "mcpgate",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "homepage_block",
+   "site": "clawx",
+   "study": "CLR",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "local_homepage_block",
+   "site": "clawx",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "local_claim",
+   "site": "clawx",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "page_200",
+   "site": "cainstudio",
+   "study": "GTX",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "cainstudio",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "cainstudio",
+   "study": "GTX",
+   "ok": true,
+   "detail": "GOVERNED_TRANSFER_SUPPORTED OMEGA-000000872"
+  },
+  {
+   "check": "page_200",
+   "site": "mcpgate",
+   "study": "GTX",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "mcpgate",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "mcpgate",
+   "study": "GTX",
+   "ok": true,
+   "detail": "GOVERNED_TRANSFER_SUPPORTED OMEGA-000000872"
+  },
+  {
+   "check": "page_200",
+   "site": "clawx",
+   "study": "GTX",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "clawx",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "clawx",
+   "study": "GTX",
+   "ok": true,
+   "detail": "GOVERNED_TRANSFER_SUPPORTED OMEGA-000000872"
+  },
+  {
+   "check": "page_200",
+   "site": "hf",
+   "study": "GTX",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "hf",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "hf",
+   "study": "GTX",
+   "ok": true,
+   "detail": "GOVERNED_TRANSFER_SUPPORTED OMEGA-000000872"
+  },
+  {
+   "check": "homepage_block",
+   "site": "cainstudio",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "homepage_block",
+   "site": "mcpgate",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "homepage_block",
+   "site": "clawx",
+   "study": "GTX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "local_homepage_block",
+   "site": "clawx",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "local_claim",
+   "site": "clawx",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "page_200",
+   "site": "cainstudio",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "cainstudio",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "cainstudio",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "RESEARCH_JUDGMENT_SUPPORTED OMEGA-000000873"
+  },
+  {
+   "check": "page_200",
+   "site": "mcpgate",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "mcpgate",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "mcpgate",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "RESEARCH_JUDGMENT_SUPPORTED OMEGA-000000873"
+  },
+  {
+   "check": "page_200",
+   "site": "clawx",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "clawx",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "clawx",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "RESEARCH_JUDGMENT_SUPPORTED OMEGA-000000873"
+  },
+  {
+   "check": "page_200",
+   "site": "hf",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "page_seal",
+   "site": "hf",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "snapshot",
+   "site": "hf",
+   "study": "FRJ",
+   "ok": true,
+   "detail": "RESEARCH_JUDGMENT_SUPPORTED OMEGA-000000873"
+  },
+  {
+   "check": "homepage_block",
+   "site": "cainstudio",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "homepage_block",
+   "site": "mcpgate",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "homepage_block",
+   "site": "clawx",
+   "study": "FRJ",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "note": "Four vendor-operated surfaces in one administrative domain. HTTP 200 is not scientific correctness."
+}

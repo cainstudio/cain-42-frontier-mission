@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.frontier.gate_lines.v1",
+ "study": "CLW",
+ "generated_at": "2026-11-29T03:20:18Z",
+ "gates": {
+  "G2_world_model_improvement": "PASS",
+  "G3_causal_discovery": "PARTIAL",
+  "G9_first_order_rsi": "PARTIAL",
+  "G10_second_order_rsi": "FAIL",
+  "G11_multigeneration_replication": "NOT_TESTABLE",
+  "G13_evaluator_integrity": "PARTIAL",
+  "G14_independent_reproducibility": "BLOCKED",
+  "G15_omega_mcpgate_governance": "PASS"
+ },
+ "note": "merge into GATES.json by the gate owner"
+}

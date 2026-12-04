@@ -1,0 +1,3219 @@
+{
+ "schema": "cain42.frontier.research-lineage.v1",
+ "generated_at": "2026-11-29T00:04:02Z",
+ "seals_total": 456,
+ "verdicts": {
+  "ALLOWED": 454,
+  "DENIED": 2
+ },
+ "first": {
+  "seal": 70,
+  "verdict": "ALLOWED",
+  "bundle": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+  "merkle": "manifest-sha256:04214ed8f2d97fa006138ec17f73edd16b9af4d6701ea91d076676fcc8447407",
+  "sealed_at": "2026-11-23T21:11:24Z"
+ },
+ "latest": {
+  "seal": 868,
+  "verdict": "ALLOWED",
+  "bundle": "https://clawx.click/evidence/ccm-concurrent-claim-memory-2026-11-29/",
+  "merkle": "aaac3b6e7b9b6249e7ea19bd8994f538df8fff25cba3c1c156fca0e88658da2e",
+  "sealed_at": "2026-11-28T23:45:00Z"
+ },
+ "commits_total": 4087,
+ "commits_since_2026-11-28": 156,
+ "entries": [
+  {
+   "seal": 70,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+   "merkle": "manifest-sha256:04214ed8f2d97fa006138ec17f73edd16b9af4d6701ea91d076676fcc8447407",
+   "sealed_at": "2026-11-23T21:11:24Z"
+  },
+  {
+   "seal": 71,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e129-rsi-2026-11-21/",
+   "merkle": "07fdca497a5cc021802919dbec73fee81f422ea3cfc17aa4ee23de49e5782c3f",
+   "sealed_at": "2026-11-23T21:11:24Z"
+  },
+  {
+   "seal": 72,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e130-rsi-2026-11-21/",
+   "merkle": "3f5fdeffbcd48b813fbe669b0dd0e092751b0519a09ef3220d5d4281bda5a690",
+   "sealed_at": "2026-11-23T21:11:25Z"
+  },
+  {
+   "seal": 73,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e131-rsi-2026-11-21/",
+   "merkle": "91b1951f8ccea10ee668271221562d63eb6350b60f550d2349456a695c1eb4a7",
+   "sealed_at": "2026-11-23T21:11:26Z"
+  },
+  {
+   "seal": 74,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e132-rsi-2026-11-21/",
+   "merkle": "fdb79edf6191c0fb6cd2e057ee517216904390abcbf9241c8ce5cded0e24f398",
+   "sealed_at": "2026-11-23T21:11:26Z"
+  },
+  {
+   "seal": 75,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e135-rsi-2026-11-21/",
+   "merkle": "1e3b573e767bf26bcb67d9149b8ad0e5a1993522c9169aad9d8272c7df706161",
+   "sealed_at": "2026-11-23T21:11:26Z"
+  },
+  {
+   "seal": 76,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e136-rsi-2026-11-21/",
+   "merkle": "2f9459e5fc1f56e86023102356d159a3ca15b535566ae7e140c8e13728bbc719",
+   "sealed_at": "2026-11-23T21:11:27Z"
+  },
+  {
+   "seal": 77,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e145-mass-scale-research-2026-11-22/",
+   "merkle": "3a99e8fcc9983b2fddd98511cdc174acb4a19ad08b6f2ba5c8f0ff1878780b73",
+   "sealed_at": "2026-11-23T21:11:50Z"
+  },
+  {
+   "seal": 78,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e146-rsi-acceptance-fix-2026-11-22/",
+   "merkle": "d2762747153e1762b0551e4194fdc418eba6e426013be7cfbbae492ac1ecfe3b",
+   "sealed_at": "2026-11-23T21:11:53Z"
+  },
+  {
+   "seal": 79,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e147-diagnosing-proposer-2026-11-22/",
+   "merkle": "04c897be86d428c91fec8eec9783814e7ba560f429eacb8f5b77bc14b4d2074b",
+   "sealed_at": "2026-11-23T21:11:55Z"
+  },
+  {
+   "seal": 80,
+   "verdict": "DENIED",
+   "bundle": "https://clawx.click/evidence/e148-confirmatory-rsi-2026-11-22/",
+   "merkle": "281188bb7281ed9fdefa29f9e00a5319e28e6f02c463747f8e1c1ab42bb4627e",
+   "sealed_at": "2026-11-23T21:11:56Z"
+  },
+  {
+   "seal": 81,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e149-replication-2026-11-22/",
+   "merkle": "5d5d3c38b32fcf2a5214b553939993c4888483e03a65586053c3840cd84522e8",
+   "sealed_at": "2026-11-23T21:12:09Z"
+  },
+  {
+   "seal": 82,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e150-recursive-research-2026-11-22/",
+   "merkle": "f990aef92e47c18589607bf245b075c3e107ac2c42eda51de947d86268a65848",
+   "sealed_at": "2026-11-23T21:12:57Z"
+  },
+  {
+   "seal": 83,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e152-compounding-code-2026-11-23/",
+   "merkle": "97fd1dc619a50efc1dd08a0f89ad408df552c6dc297f58ea97e52ae378e9256a",
+   "sealed_at": "2026-11-23T21:13:35Z"
+  },
+  {
+   "seal": 84,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e151-self-writing-research-2026-11-23/",
+   "merkle": "13cdb17c44dbf9a3dfb185dbcfe379ea2d002178e8d61d1135e92133d36dd71e",
+   "sealed_at": "2026-11-23T21:14:05Z"
+  },
+  {
+   "seal": 85,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e156-atlas-replication-2026-11-23/",
+   "merkle": "e9b6c8276e0f6408b833288a63feffaad4642115c8f5eced92a2ab0408b6f513",
+   "sealed_at": "2026-11-23T21:15:43Z"
+  },
+  {
+   "seal": 86,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e155-superorganism-preregistration-2026-11-23/",
+   "merkle": "b95afb1137ac2445876da0066c7ff38705538da9bce66fe9daba6253f483f228",
+   "sealed_at": "2026-11-23T21:15:43Z"
+  },
+  {
+   "seal": 87,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e154-claude-research-r2-2026-11-23/",
+   "merkle": "adb1d3f9a6a1bd1051d7dd2f36575b8be205865426f37e58d8555cb5e7826887",
+   "sealed_at": "2026-11-23T21:15:43Z"
+  },
+  {
+   "seal": 88,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e157-research-organism-2026-11-23/",
+   "merkle": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+   "sealed_at": "2026-11-23T21:15:44Z"
+  },
+  {
+   "seal": 89,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e160-wallbreaker-superorganism-2026-11-23/",
+   "merkle": "e532a7d396a607f99b6c9d81843c1f5505049970c5775cf155fcbf56c1069d56",
+   "sealed_at": "2026-11-23T21:15:44Z"
+  },
+  {
+   "seal": 90,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e154-claude-research-phase1-2026-11-23/",
+   "merkle": "7b99d6a0252d0c081409858cb670be468b00d5c9fd1f9aedb34aca375eaff392",
+   "sealed_at": "2026-11-23T21:15:44Z"
+  },
+  {
+   "seal": 91,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e158-unified-superorganism-2026-11-23/",
+   "merkle": "995003f377134ce15ba8f60c9bbc64d306b36799797433e51f03d38f66402a38",
+   "sealed_at": "2026-11-23T21:15:44Z"
+  },
+  {
+   "seal": 92,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e159-meta-rsi-superorganism-2026-11-23/",
+   "merkle": "31c7fbc324d6377ad593444d778bd57c5305e4967050303b8341ab3d8c910a5a",
+   "sealed_at": "2026-11-23T21:15:44Z"
+  },
+  {
+   "seal": 93,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/omega-seal-2026-11-23/",
+   "merkle": "sha256sums:f33da00827b522aad16ddd3db0c056f26d9e3cf8ecb18da261a160e9becd6e39",
+   "sealed_at": "2026-11-23T21:15:49Z"
+  },
+  {
+   "seal": 94,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/omega-organism-2026-11-23/",
+   "merkle": "sha256sums:54ddf9ffd9f6b502d7a1bd03d0eea6b727f89a3a7b5de7ca6b0e246931ebbfe5",
+   "sealed_at": "2026-11-23T21:15:50Z"
+  },
+  {
+   "seal": 99,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e155-superorganism-test-2026-11-23/",
+   "merkle": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+   "sealed_at": "2026-11-24T01:14:53Z"
+  },
+  {
+   "seal": 101,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e165-self-improver-breakthrough-2026-11-24/",
+   "merkle": "1095c177ef7762b576e78f33ea2e7f99651b3c94588f063a5e6f114b5357f434",
+   "sealed_at": "2026-11-24T02:11:50Z"
+  },
+  {
+   "seal": 102,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e163-recursive-generalization-2026-11-24/",
+   "merkle": "manifest-sha256:dde98889fd34f902eec83781147dedb9e87b02e7f2070b331771eeb1ec451c86",
+   "sealed_at": "2026-11-24T02:12:06Z"
+  },
+  {
+   "seal": 103,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e164-preregistered-integration-2026-11-24/",
+   "merkle": "19e5304c9e4caea7d8cb9c881c9b8c7fb009be00900f0c795c8ec2811fb47236",
+   "sealed_at": "2026-11-24T02:12:15Z"
+  },
+  {
+   "seal": 104,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e162-generalization-2026-11-23/",
+   "merkle": "c5a2f7fbe6c25211be3b82e6a387bed361c065653a018aae37547080bb611147",
+   "sealed_at": "2026-11-24T02:17:21Z"
+  },
+  {
+   "seal": 111,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e166-generalization-firewall-2026-11-24/",
+   "merkle": "manifest-sha256:04436e30d6e63e455b3a2d8b604a41705e2b26aa546d79e52dfe633ade8302ab",
+   "sealed_at": "2026-11-24T03:54:14Z"
+  },
+  {
+   "seal": 114,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e167-written-vs-chosen-2026-11-24/",
+   "merkle": "ba6a8678ac66859c26b92c08b63a5cafaf0d719f9d9d8166fa695e0894b85d5a",
+   "sealed_at": "2026-11-24T05:54:49Z"
+  },
+  {
+   "seal": 115,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e168-generalization-firewall-2026-11-24/",
+   "merkle": "manifest-sha256:95a6b058226eef08b8b5869a0b09ca211688eadedb5e76781511f468be006fb2",
+   "sealed_at": "2026-11-24T05:59:51Z"
+  },
+  {
+   "seal": 122,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e170-second-order-rsi-2026-11-24/",
+   "merkle": "5031cefd2e27fbbb9573f84765dca82bf1a71f1938caeda51edb5c4c609a4c4b",
+   "sealed_at": "2026-11-24T12:03:28Z"
+  },
+  {
+   "seal": 123,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e172-self-improved-process-2026-11-24/",
+   "merkle": "782393cd9bfd411fdb669dcf6b722607c3a954cd4b5131cfae745a876a6286bd",
+   "sealed_at": "2026-11-24T12:07:48Z"
+  },
+  {
+   "seal": 124,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e169-document-accuracy-reader-2026-11-24/",
+   "merkle": "130e7b60f2299648133418564e83d491cd37a9675e2440aa01ee324262a8ee8e",
+   "sealed_at": "2026-11-24T12:41:10Z"
+  },
+  {
+   "seal": 126,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e173-real-benchmarks-2026-11-24/",
+   "merkle": "a7ec1d115829b62a43d39c7f908a96111b568262d437254d5a374531d48a16ce",
+   "sealed_at": "2026-11-24T12:52:28Z"
+  },
+  {
+   "seal": 127,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e175-advanced-software-math-2026-11-24/",
+   "merkle": "7cc82ebd9b6315767aa01bf101f595ba173b9f3114cf618edb8548a41ca007f1",
+   "sealed_at": "2026-11-24T13:19:56Z"
+  },
+  {
+   "seal": 128,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e174-harder-benchmarks-2026-11-24/",
+   "merkle": "b1fc19a9331954d753081b99b7256482e189cd1ad2fe834bcc034154dedfa66e",
+   "sealed_at": "2026-11-24T13:20:41Z"
+  },
+  {
+   "seal": 131,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e179-compounding-generations-2026-11-24/",
+   "merkle": "88cae42d5570a318d5c2c4319b716b49d3e71c69d0550f285b5c4956e89825a6",
+   "sealed_at": "2026-11-24T15:41:22Z"
+  },
+  {
+   "seal": 135,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e185-audit-of-e184-2026-11-24/",
+   "merkle": "9c4d946362746b7210851cb813a68f36495e004ad2ab3f9d522fb7ca8c0c821e",
+   "sealed_at": "2026-11-24T16:23:07Z"
+  },
+  {
+   "seal": 136,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e183-rsi-capability-stack-2026-11-24/",
+   "merkle": "fcae0c71bee6cb8b190c472a3ce7b6ae70038c88620b6dfeacb740a5412cb44f",
+   "sealed_at": "2026-11-24T16:24:50Z"
+  },
+  {
+   "seal": 137,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e184-rsi-compounding-2026-11-24/",
+   "merkle": "9bc11754cd99219795841466473ef19d7e2d6708b24d396d6b51afa2b8d0198c",
+   "sealed_at": "2026-11-24T16:24:50Z"
+  },
+  {
+   "seal": 138,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e186-compounding-conditions-2026-11-24/",
+   "merkle": "6885040ab717c5d6f0002df9ccea5268b9d19ab38a1b67b2f668747b3a4dc723",
+   "sealed_at": "2026-11-24T16:37:59Z"
+  },
+  {
+   "seal": 141,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e188-claim-integrity-2026-11-24/",
+   "merkle": "c110b9a7378368daa5c35adaefcd8c78d5d55a8a00b482153a94d97c8912a4e6",
+   "sealed_at": "2026-11-24T16:56:45Z"
+  },
+  {
+   "seal": 142,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e180-prereg-chain-2026-11-24/",
+   "merkle": "4a6fcf30d73ab4c787dfe1d75aecb1737ac1b2528192bf76a6c5767a4597cc80",
+   "sealed_at": "2026-11-24T17:11:15Z"
+  },
+  {
+   "seal": 143,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e192-drift-recovery-2026-11-24/",
+   "merkle": "8010e56f3bcd291584e2a8d5c95a26ae00542cd25499b57cabbb6540f98a045e",
+   "sealed_at": "2026-11-24T17:20:55Z"
+  },
+  {
+   "seal": 144,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e187-strengthened-learner-2026-11-24/",
+   "merkle": "772ab7df5903bf3c5e5459fc1bec795343e63a4aea91bf10657f19013c0054f0",
+   "sealed_at": "2026-11-24T17:27:56Z"
+  },
+  {
+   "seal": 145,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e195-multidomain-rsi-organism-2026-11-24/",
+   "merkle": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+   "sealed_at": "2026-11-24T17:28:18Z"
+  },
+  {
+   "seal": 147,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e196-adaptive-lml-gp-organism-2026-11-24/",
+   "merkle": "2aaed5342bd7244e533a25c3f15254e565ce6f4566ca107fc75353aeb21d4d66",
+   "sealed_at": "2026-11-24T18:00:58Z"
+  },
+  {
+   "seal": 148,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e201-program-disjoint-2026-11-24/",
+   "merkle": "da769fa8d389d43159c1a915e7ae60ad34e2638e422ff00bb31b02620a17f498",
+   "sealed_at": "2026-11-24T18:09:59Z"
+  },
+  {
+   "seal": 150,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e202-equal-search-2026-11-24/",
+   "merkle": "01b13f249b41fd03dd18766e2542545a596d4088496c93da66ae9e37ca14af11",
+   "sealed_at": "2026-11-24T18:29:54Z"
+  },
+  {
+   "seal": 151,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e200-library-rules-2026-11-24/",
+   "merkle": "d53bce61ecd48fb588fc3d7c6341a599233c9e1b6fd7ac8095fa800e55000e64",
+   "sealed_at": "2026-11-24T18:40:45Z"
+  },
+  {
+   "seal": 153,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e203-new-families-2026-11-24/",
+   "merkle": "966125761725981d6afc651dff2e2b308c470d72dc6b9c3317039c7694eed203",
+   "sealed_at": "2026-11-24T18:52:40Z"
+  },
+  {
+   "seal": 155,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e204-source-secret-2026-11-24/",
+   "merkle": "81f7b59b707d98fee48c15617a5c302a64cc392419835a995bdb364f99c936b8",
+   "sealed_at": "2026-11-24T18:58:51Z"
+  },
+  {
+   "seal": 156,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e205-new-families-2026-11-24/",
+   "merkle": "c6c21120078bb00edec786a22454d9c13361302b4ec608056128baffc04d2d51",
+   "sealed_at": "2026-11-24T19:04:21Z"
+  },
+  {
+   "seal": 157,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/pbft-safety-fix-2026-11-24/",
+   "merkle": "bc9e138157b41bcc6430b841a11f3e898df47d6466121f036ecd5c058fdc7d21",
+   "sealed_at": "2026-11-24T19:05:40Z"
+  },
+  {
+   "seal": 158,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e231-open-world-2026-11-24/",
+   "merkle": "eafe6f598b13d17f387c660cf776807cd11563837463d1f432c17a778b3741fb",
+   "sealed_at": "2026-11-24T19:37:45Z"
+  },
+  {
+   "seal": 159,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e181-compounding-chains-2026-11-24/",
+   "merkle": "b07d8984f330e45c4fdd7d03d6aeb4f91dc1a0bd940c6c32102b34ff55c33440",
+   "sealed_at": "2026-11-24T19:47:50Z"
+  },
+  {
+   "seal": 162,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e232-content-transfer-2026-11-24/",
+   "merkle": "fe3f31deea03942318766a04da64c404015c32009fdb28aa28c14657b1219a16",
+   "sealed_at": "2026-11-24T21:00:45Z"
+  },
+  {
+   "seal": 163,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e233-forensic-2026-11-24/",
+   "merkle": "61283d6b0c3eb0054addcc1eeff0d7033bedb5c37f3054edcf373d866551e4c0",
+   "sealed_at": "2026-11-24T21:04:54Z"
+  },
+  {
+   "seal": 165,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e234-governed-nonidentity-2026-11-24/",
+   "merkle": "88edd9919c58af726dabb047768ae9a8d02be9f0fa1aba61d1aa4be189d9bfc9",
+   "sealed_at": "2026-11-24T21:35:30Z"
+  },
+  {
+   "seal": 169,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e235-coverage-nonidentity-2026-11-24/",
+   "merkle": "32153acb7b9430acca698f63f69610c88ec3afb86c60c94a7254b4d82799092f",
+   "sealed_at": "2026-11-25T00:09:59Z"
+  },
+  {
+   "seal": 170,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e237-persistent-organism-2026-11-25/",
+   "merkle": "c0fb5fe1eb63ee3f7b660064ef6b6ee54833af9a138a462ca9eb6520eee9196c",
+   "sealed_at": "2026-11-25T00:37:58Z"
+  },
+  {
+   "seal": 171,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e237-campaign-2026-11-25/",
+   "merkle": "3a30916024f136a9d4872f4ee9722a814c644358457007580faa6c7493887b1e",
+   "sealed_at": "2026-11-25T00:46:57Z"
+  },
+  {
+   "seal": 174,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e239-model-policies-2026-11-25/",
+   "merkle": "c2541bbed8a2628080ed5f8a963455bd7e6d0585d83fbf09b41ca5279c4ca947",
+   "sealed_at": "2026-11-25T01:14:20Z"
+  },
+  {
+   "seal": 175,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e236-knowledge-retention-transfer-2026-11-25/",
+   "merkle": "fb313b1a887a352fc2efa07b3323a643213eeeab854936dc522cf65cee690e2f",
+   "sealed_at": "2026-11-25T01:15:31Z"
+  },
+  {
+   "seal": 179,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e241-model-selectors-2026-11-25/",
+   "merkle": "3bb3d6163e69f5217ff8a888b7a74dc2ffa6a1f6e0dd17bd7c43ac93ea50ee73",
+   "sealed_at": "2026-11-25T01:44:16Z"
+  },
+  {
+   "seal": 180,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e240-unified-organism-2026-11-25/",
+   "merkle": "9e0cb8fddcc0c9aab18cf2768176b23d4687ccc83c9c6e106c0207426e42bf94",
+   "sealed_at": "2026-11-25T01:48:37Z"
+  },
+  {
+   "seal": 182,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e242-ood-selectors-2026-11-25/",
+   "merkle": "41d9274c689f6c09acd3bdedece3fcf99d032508333d960ca54745465f2237e5",
+   "sealed_at": "2026-11-25T02:00:06Z"
+  },
+  {
+   "seal": 184,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e243-breakthrough-2026-11-25/",
+   "merkle": "92e8c55ffeb588b54d058cae65c9994d6d52d391163c83f23e76b812980cc9e3",
+   "sealed_at": "2026-11-25T02:25:21Z"
+  },
+  {
+   "seal": 185,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e244-integer-policy-2026-11-25/",
+   "merkle": "8622c156bc5ab511e4ed7eff5c3ecfbbe1289633a7a94d591147fe6469e69ee2",
+   "sealed_at": "2026-11-25T02:27:05Z"
+  },
+  {
+   "seal": 187,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e246-recursive-policy-2026-11-25/",
+   "merkle": "d85875edebb1f34026fc9c375a43288a7a66a5f93c7df0324d4c736971554443",
+   "sealed_at": "2026-11-25T02:50:15Z"
+  },
+  {
+   "seal": 188,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e245-recursive-ast-2026-11-25/",
+   "merkle": "bccc10ad5e1d0f6672ba539cfc0309af5a5059989cd5cc822a9af4eca4a086af",
+   "sealed_at": "2026-11-25T02:54:40Z"
+  },
+  {
+   "seal": 189,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e247-code-policies-2026-11-25/",
+   "merkle": "7ccc3b4b7e0cdffdb16a8bbc19ce0c63497075b2513e15f76171436a549db197",
+   "sealed_at": "2026-11-25T03:05:02Z"
+  },
+  {
+   "seal": 192,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e249-graph-policies-2026-11-25/",
+   "merkle": "f0ab701418331871c9a079e4216f190f54d7303c6208af4f87754fde855f5268",
+   "sealed_at": "2026-11-25T04:50:09Z"
+  },
+  {
+   "seal": 198,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e250-synth-checkpoints-2026-11-25/",
+   "merkle": "47d013f60d4c4e6f37553013c3017607504fbdf5d6d625e56554e76e1c18ac15",
+   "sealed_at": "2026-11-25T10:45:08Z"
+  },
+  {
+   "seal": 200,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e248-robust-rsi-2026-11-25/",
+   "merkle": null,
+   "sealed_at": "2026-11-25T11:10:33Z"
+  },
+  {
+   "seal": 201,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e251-costseq-2026-11-25/",
+   "merkle": "1cd24bd7bfaec080ee55308c28910c36c331b9335fcb4434e1ab521c738b0d80",
+   "sealed_at": "2026-11-25T11:10:33Z"
+  },
+  {
+   "seal": 203,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e253-nested-cv-2026-11-25/",
+   "merkle": "37838d9f41d064bcf1e4a6f498a8e73773fa884cbdc30de77a23c1b4c500a76d",
+   "sealed_at": "2026-11-25T11:33:52Z"
+  },
+  {
+   "seal": 204,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e252-winners-curse-2026-11-25/",
+   "merkle": "383af59fc6e021f4696503c0d2be99ad6474115923beaf22ae86791591909519",
+   "sealed_at": "2026-11-25T11:41:34Z"
+  },
+  {
+   "seal": 205,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e255-graph-cv-2026-11-25/",
+   "merkle": "c18d1e4e49ed17b172f4816d228a7821ac8cbe29a503c53f9b74ef2e2c59f47e",
+   "sealed_at": "2026-11-25T11:44:12Z"
+  },
+  {
+   "seal": 207,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e256-canonical-index-2026-11-25/",
+   "merkle": "6e7544126238defe47def5b8e2970776308ca3d54c29f573db9e937cc536abbd",
+   "sealed_at": "2026-11-25T11:53:57Z"
+  },
+  {
+   "seal": 209,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e238-organism-knowledge-2026-11-25/",
+   "merkle": "76634616a5c274a48d76a012784cf75eb9182c2523ca10682d34683620e87169",
+   "sealed_at": "2026-11-25T12:01:40Z"
+  },
+  {
+   "seal": 210,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e259-dnf-structure-2026-11-25/",
+   "merkle": "7df7e56368d0da7661b485c8224a446985171ad7f36168d6984cb96b3728cce3",
+   "sealed_at": "2026-11-25T12:05:05Z"
+  },
+  {
+   "seal": 211,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e258-ultimate-rsi-2026-11-25/",
+   "merkle": "88a59c0e7c2dfde34d4489c4b5250c8da9d73e2201dab1a9037392716c1c6632",
+   "sealed_at": "2026-11-25T12:13:00Z"
+  },
+  {
+   "seal": 212,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e261-dnf-replication-2026-11-25/",
+   "merkle": "bf99021a9b5750e3d5a0497520328a5bed614610f67e9b70b16af1328b2fbcc4",
+   "sealed_at": "2026-11-25T12:29:05Z"
+  },
+  {
+   "seal": 213,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e263-heldout-structure-2026-11-25/",
+   "merkle": "836a62f3ad39c097704d28870dcfdfe9ed0a1529fd56017b208208417d8bb766",
+   "sealed_at": "2026-11-25T12:36:04Z"
+  },
+  {
+   "seal": 215,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e264-larger-grammar-2026-11-25/",
+   "merkle": "8d61fe6c15e456eb2d8c456ff823e031f2bcbc5fb5e42d23957480efc1792f0d",
+   "sealed_at": "2026-11-25T12:50:27Z"
+  },
+  {
+   "seal": 216,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e265-beam-grammar-2026-11-25/",
+   "merkle": "bc07c58a363c8820dde42ac962c8807c043cb6af3b7ee08e42b5c31abe3b6233",
+   "sealed_at": "2026-11-25T12:57:35Z"
+  },
+  {
+   "seal": 217,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e266-canonical-index-v2-2026-11-25/",
+   "merkle": "eb30c71b7afba93df079ac0368c6cfea581e6cff84539fdb715db90db311ef70",
+   "sealed_at": "2026-11-25T13:04:05Z"
+  },
+  {
+   "seal": 218,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e262-reproducible-organism-2026-11-25/",
+   "merkle": null,
+   "sealed_at": "2026-11-25T13:07:04Z"
+  },
+  {
+   "seal": 221,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e265-exact-structure-2026-11-25/",
+   "merkle": "9ba221f4c259ff38867731e8eebdf67e8cd12777f4a1b2c23782e9726bfee236",
+   "sealed_at": "2026-11-25T13:15:45Z"
+  },
+  {
+   "seal": 222,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e267-canonical-index-v3-2026-11-25/",
+   "merkle": "0ce7583bd7fa718312c7a344cdae97e425d88844805389a931775ac6b120700f",
+   "sealed_at": "2026-11-25T13:22:45Z"
+  },
+  {
+   "seal": 224,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e268-complete-solver-2026-11-25/",
+   "merkle": "44471afa788171b02705d68e475ee95bcc408dd6f9d829f613817b546ebb185b",
+   "sealed_at": "2026-11-25T13:33:02Z"
+  },
+  {
+   "seal": 225,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e272-active-identification-2026-11-25/",
+   "merkle": "4c97b9d8bee45ce1adca8b6b829c3184ab9134e7f8449c204a2d2360c98ba72b",
+   "sealed_at": "2026-11-25T13:37:47Z"
+  },
+  {
+   "seal": 227,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e271-active-identification-2026-11-25/",
+   "merkle": "c6c1699dfcbf0ea9e5117f9155e26714b5413c87b004299ddb8ae7674fa02484",
+   "sealed_at": "2026-11-25T13:40:09Z"
+  },
+  {
+   "seal": 228,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e269-complete-identifiability-2026-11-25/",
+   "merkle": "a5978d92d5bb5a0719744c2f277a41a7bbbf5b5eb9475d55d673d7e4efa4d507",
+   "sealed_at": "2026-11-25T13:44:12Z"
+  },
+  {
+   "seal": 229,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e270-quotient-organism-2026-11-25/",
+   "merkle": "3b5e9bd2bb3347884a7c16748f9137ab0e8b054b6bf0acaa0fd4d404761a054b",
+   "sealed_at": "2026-11-25T13:46:18Z"
+  },
+  {
+   "seal": 231,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e273-active-scales-2026-11-25/",
+   "merkle": "7c8157c1e97ef0aa0b74871a378309a0b16a9726a89cc6834d9c70519e25bf0b",
+   "sealed_at": "2026-11-25T13:57:17Z"
+  },
+  {
+   "seal": 233,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e274-model-repair-scale-2026-11-25/",
+   "merkle": "b813f6e47a7de46af082507b9d76ab28bc4502bfd37c8adbe501ef7d7f0729c5",
+   "sealed_at": "2026-11-25T14:15:32Z"
+  },
+  {
+   "seal": 234,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e275-model-prior-2026-11-25/",
+   "merkle": "7aed7bfc2788b970822dccb58b4d8c1a01501617b4f4cc1870bd7626ca3f37fc",
+   "sealed_at": "2026-11-25T14:19:05Z"
+  },
+  {
+   "seal": 235,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e281-byzantine-oracle-2026-11-25/",
+   "merkle": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+   "sealed_at": "2026-11-25T14:22:28Z"
+  },
+  {
+   "seal": 236,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e282-four-oracle-2026-11-25/",
+   "merkle": "6a5ea9ff4fb27d2e706507ea03111894d7d31a93ca0f01521c9c6aa7a8532a1a",
+   "sealed_at": "2026-11-25T14:38:05Z"
+  },
+  {
+   "seal": 237,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e283-audit-gated-2026-11-25/",
+   "merkle": "ac8338bab639015d1b2dc0c8bace24c377e6914cac9f94947471c05522f02497",
+   "sealed_at": "2026-11-25T14:44:58Z"
+  },
+  {
+   "seal": 238,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e284-cross-panel-audit-2026-11-25/",
+   "merkle": "7a09e3c74d96ef8747b9567cb58f2d629c42808ff09eccefb676993008f3021f",
+   "sealed_at": "2026-11-25T14:46:19Z"
+  },
+  {
+   "seal": 240,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e285-dedup-cross-audit-2026-11-25/",
+   "merkle": "0bf81a4a63ee42149fdfbe203ac31a5e45b4108471b59737069639993fc92610",
+   "sealed_at": "2026-11-25T14:55:18Z"
+  },
+  {
+   "seal": 241,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e286-audit-strength-2026-11-25/",
+   "merkle": "9135a07774742a99063637cdfd115991901a900cd707fe7b032f093a7725bfe3",
+   "sealed_at": "2026-11-25T14:58:55Z"
+  },
+  {
+   "seal": 242,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e287-four-oracle-2026-11-25/",
+   "merkle": "d6f1aa8a2f3b6bfa829a57bf536ba001347cb288204e538837431f14150810b6",
+   "sealed_at": "2026-11-25T15:00:11Z"
+  },
+  {
+   "seal": 243,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e287-adaptive-collusion-2026-11-25/",
+   "merkle": "d6f1aa8a2f3b6bfa829a57bf536ba001347cb288204e538837431f14150810b6",
+   "sealed_at": "2026-11-25T15:01:40Z"
+  },
+  {
+   "seal": 244,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e289-boundary-cascade-2026-11-25/",
+   "merkle": "e51f6de350777709935debac5d7ad7e3406d082c7a20e21d3b656b46dec4550d",
+   "sealed_at": "2026-11-25T15:05:23Z"
+  },
+  {
+   "seal": 245,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e290-escalation-strength-2026-11-25/",
+   "merkle": "64a2c3c527ca38c90994a6e5b3f2a2668baae673540a1303d5fc788a4730896f",
+   "sealed_at": "2026-11-25T15:17:14Z"
+  },
+  {
+   "seal": 246,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e291-correlated-anchors-2026-11-25/",
+   "merkle": "96a24abf1bb5456efa782754af4d9a018cdbfb95f3190f683684ce826fae63a8",
+   "sealed_at": "2026-11-25T15:20:06Z"
+  },
+  {
+   "seal": 247,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e292-crosscheck-2026-11-25/",
+   "merkle": "41617810025001fba7615dedb8511fa23562951ed657c78731fdc692d426a718",
+   "sealed_at": "2026-11-25T15:32:25Z"
+  },
+  {
+   "seal": 248,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e293-quorum-threshold-2026-11-25/",
+   "merkle": "29e36c44c68b722e5cad0412003efd80df18d21da6fc2a109acef79d0f7070c6",
+   "sealed_at": "2026-11-25T15:33:28Z"
+  },
+  {
+   "seal": 249,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e294-correlated-crosschecks-2026-11-25/",
+   "merkle": "ba423a77178c5c5adacd54cce10e734eacce1e384efef089e26ca0931a3ad2f0",
+   "sealed_at": "2026-11-25T15:41:37Z"
+  },
+  {
+   "seal": 251,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e288-audit-scales-2026-11-25/",
+   "merkle": "49adddbbf9e8c3d9c2cf43c7d16d2754e3d227cde5dc4560ebfb26e5f1c301b9",
+   "sealed_at": "2026-11-25T15:50:09Z"
+  },
+  {
+   "seal": 252,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e280-frontier-benchmarks-2026-11-25/",
+   "merkle": "fa072752357df7bb2bd311e49832f612e254c562761dfcb52cc669947d6ed478",
+   "sealed_at": "2026-11-25T16:11:07Z"
+  },
+  {
+   "seal": 253,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e295-index-v4-2026-11-25/",
+   "merkle": "c11acaa337149d79337627ca18b65811180804103f1bf157f9698621303cbd1c",
+   "sealed_at": "2026-11-25T16:21:26Z"
+  },
+  {
+   "seal": 254,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e297-claim-audit-2026-11-25/",
+   "merkle": "3fb78791d2b370986b98a64f15a5c7e76904ff0ae05805f36595dee61d6bb824",
+   "sealed_at": "2026-11-25T16:27:44Z"
+  },
+  {
+   "seal": 255,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e296-hypothesis-pinning-2026-11-25/",
+   "merkle": "b1e2e063c938ea35d32a0c39f0f22b6f40d2b78b16ae1591f34b9344a0636ebd",
+   "sealed_at": "2026-11-25T16:30:19Z"
+  },
+  {
+   "seal": 256,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e295-complete-version-space-2026-11-25/",
+   "merkle": "74dcecc65471db00f40ec2c61902c2c6de4d9b0b6d70ae946854dd5a8babb5b2",
+   "sealed_at": "2026-11-25T16:31:55Z"
+  },
+  {
+   "seal": 258,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e298-index-v5-2026-11-25/",
+   "merkle": "3d41b2b3bf7537dd43a25053f9f54981c19a89764c7b453ea173e9a2b31988da",
+   "sealed_at": "2026-11-25T16:37:43Z"
+  },
+  {
+   "seal": 259,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e298-pinning-depth-2026-11-25/",
+   "merkle": "1ff16cbf9fe857dcef3ea34170faba0410d6eed2a64b5116aa01dbbc573742a8",
+   "sealed_at": "2026-11-25T16:49:54Z"
+  },
+  {
+   "seal": 261,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e299-trust-boundary-2026-11-25/",
+   "merkle": "7468ad8dabe1674b1e0f80b317c61ee61b03c2cc95e03c387fed97e6fb4a574d",
+   "sealed_at": "2026-11-25T17:14:59Z"
+  },
+  {
+   "seal": 263,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e302-cross-panel-2026-11-25/",
+   "merkle": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+   "sealed_at": "2026-11-25T17:59:47Z"
+  },
+  {
+   "seal": 264,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e301-adaptive-decoy-pinning-2026-11-25/",
+   "merkle": "d09ef2de24c90bf95942c57cb714a21e3ba05465bce6764d3ee7368ac5ce65f5",
+   "sealed_at": "2026-11-25T18:03:30Z"
+  },
+  {
+   "seal": 265,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e303-warm-start-pinning-2026-11-25/",
+   "merkle": "3a8d2fe9256c729e401ab067bd5d16e7c7f9c667efb9c5f5f6b8f94b06605405",
+   "sealed_at": "2026-11-25T18:21:37Z"
+  },
+  {
+   "seal": 266,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e305-rule-consensus-2026-11-25/",
+   "merkle": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+   "sealed_at": "2026-11-25T18:38:49Z"
+  },
+  {
+   "seal": 268,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e307-verification-budgeted-anchoring-2026-11-25/",
+   "merkle": "7403b5366e5bf08b5084516d20ce38630afe9f069664c4517d4ffcdf8dcaddf0",
+   "sealed_at": "2026-11-25T18:49:50Z"
+  },
+  {
+   "seal": 270,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e306-certificate-identification-2026-11-25/",
+   "merkle": "63d85daa22406987a99b6c741552eb93bdd9ec55729755768f77a47e0676a8e8",
+   "sealed_at": "2026-11-25T18:52:23Z"
+  },
+  {
+   "seal": 271,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e310-fallible-auditor-2026-11-25/",
+   "merkle": "9da57e0c5fb651c701ed9accece284e2ddc62fd6c414cb14f749d76e323d1f9a",
+   "sealed_at": "2026-11-25T19:02:42Z"
+  },
+  {
+   "seal": 272,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e311-audit-correlation-2026-11-25/",
+   "merkle": "209eb7f5f3e854d93fc3278c8a30fb2b1ea679c07e641c865a2d858c4d7c7774",
+   "sealed_at": "2026-11-25T19:12:18Z"
+  },
+  {
+   "seal": 273,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e308-anchor-budget-scheduling-2026-11-25/",
+   "merkle": "e8d0b0ad873850ebf31dea4c4d88ec4f05c4ea1cda83f2cbf6531cbd9e4ca10f",
+   "sealed_at": "2026-11-25T19:15:54Z"
+  },
+  {
+   "seal": 274,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e309-cross-rule-resolution-2026-11-25/",
+   "merkle": "20781cc9a91b3da142dce12a612b68baf77130cc5a748f0650deb8726688b340",
+   "sealed_at": "2026-11-25T19:19:54Z"
+  },
+  {
+   "seal": 275,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e312-corruption-budget-2026-11-25/",
+   "merkle": "0406a4a1318798bd416f495bdc01f9ed73a868de0b1905739dc117b7a2ca1da6",
+   "sealed_at": "2026-11-25T19:48:34Z"
+  },
+  {
+   "seal": 277,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e316-certificate-redundancy-2026-11-25/",
+   "merkle": "ec209a8786dc41cfbca567b835b9323552e65286111ee00e724bc5b3f4c493db",
+   "sealed_at": "2026-11-25T19:59:37Z"
+  },
+  {
+   "seal": 278,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e313-escalation-ladder-2026-11-25/",
+   "merkle": "46cfffceb94298e5f36f8d7f524afa2b4b20287a2b57f0c793905c495341da9d",
+   "sealed_at": "2026-11-25T20:04:01Z"
+  },
+  {
+   "seal": 279,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e320-deferred-anchor-allocation-2026-11-25/",
+   "merkle": "64460f34fcc5ea7adfb0422effc995af22832773f349feea6e57ed39f97146af",
+   "sealed_at": "2026-11-25T20:14:22Z"
+  },
+  {
+   "seal": 280,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e317-hitting-number-2026-11-25/",
+   "merkle": "a4d96243fe8838ca7c80c5b025040837ddeda030fe21ad0da9512e8a7f15dd2b",
+   "sealed_at": "2026-11-25T20:19:30Z"
+  },
+  {
+   "seal": 281,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e314-unanimity-verified-2026-11-25/",
+   "merkle": "45800aa96eef9ee891a6a8b95113994ce4a8475139430252fc9e665ce95666fb",
+   "sealed_at": "2026-11-25T20:24:57Z"
+  },
+  {
+   "seal": 282,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e321-threshold-selection-2026-11-25/",
+   "merkle": "6017c35941c4de1a5904a7d6e44ac44559ec2c96d7e247d92745035cb956a861",
+   "sealed_at": "2026-11-25T20:43:40Z"
+  },
+  {
+   "seal": 283,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e318-disjoint-cap-2026-11-25/",
+   "merkle": "4f24b487827c57aba8f149011c0dc905874e06c26e7d69c35ac1539873783ed0",
+   "sealed_at": "2026-11-25T20:49:46Z"
+  },
+  {
+   "seal": 285,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e323-surface-attestation-2026-11-25/",
+   "merkle": "6bc19af729d499da65eed3c590ed80934dc0cbbc7a3e6866570010a078e57d02",
+   "sealed_at": "2026-11-25T20:53:17Z"
+  },
+  {
+   "seal": 286,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e324-fractional-hitting-2026-11-25/",
+   "merkle": "7e4c5807be508a2560bd85631547dc89ac6a4ae698fff2c7db9ef41bb6803a18",
+   "sealed_at": "2026-11-25T21:03:23Z"
+  },
+  {
+   "seal": 288,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e325-top-stack-normalized-2026-11-25/",
+   "merkle": "4d427ccd7b5ea01dcaf825ab3bccbecda0683dea9fdb38eb58240f72cc10e77f",
+   "sealed_at": "2026-11-25T21:06:34Z"
+  },
+  {
+   "seal": 289,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e322-anchor-completeness-2026-11-25/",
+   "merkle": "cffdd93e29cf1ae1fb88e0b33e85ef3050b9af2c4baecbf7b3c4bd8bcdb7ec44",
+   "sealed_at": "2026-11-25T21:08:39Z"
+  },
+  {
+   "seal": 291,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e326-fallible-verifier-2026-11-25/",
+   "merkle": "8976f714ea5ddfd3ae4805b9dce8b4652259540160c252796af30aa39463e6d4",
+   "sealed_at": "2026-11-25T21:20:40Z"
+  },
+  {
+   "seal": 293,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e327-live-surface-verified-2026-11-25/",
+   "merkle": "9cf3940055e59c8f47d0d819cca4a0c9c6a20fd6212dfa9425e35f6414a1ea10",
+   "sealed_at": "2026-11-25T21:22:25Z"
+  },
+  {
+   "seal": 294,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e330-live-state-attestation-2026-11-25/",
+   "merkle": "2cf6ca302a9db32cedb8e33301548a9499790b6779475325b1d937759c0b2346",
+   "sealed_at": "2026-11-25T21:25:11Z"
+  },
+  {
+   "seal": 296,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e327q-quantized-audit-2026-11-25/",
+   "merkle": "9193e1eb2c93ca27a0dc81578df54dab879c2cc2faed012f59e6bd6f90adbe4d",
+   "sealed_at": "2026-11-25T22:07:16Z"
+  },
+  {
+   "seal": 298,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e331-schedule-transfer-2026-11-25/",
+   "merkle": "6b82cbb124e52fa9ca6602dd1c64080a452238fa11ccee5a047382910c08174a",
+   "sealed_at": "2026-11-25T23:28:43Z"
+  },
+  {
+   "seal": 299,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e331-silent-drift-2026-11-25/",
+   "merkle": "d792b4c9e603bcde28fce6921e28e06d2f1bb4179581fea7411e22a123602801",
+   "sealed_at": "2026-11-25T23:34:07Z"
+  },
+  {
+   "seal": 300,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e332-sequential-certificate-2026-11-25/",
+   "merkle": "5f643838e13d39d6bb7ba4a76d1f3dc2237e34eeb2fdc8954419024d7a884431",
+   "sealed_at": "2026-11-25T23:35:55Z"
+  },
+  {
+   "seal": 302,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e331d-silent-drift-2026-11-25/",
+   "merkle": "d792b4c9e603bcde28fce6921e28e06d2f1bb4179581fea7411e22a123602801",
+   "sealed_at": "2026-11-25T23:39:04Z"
+  },
+  {
+   "seal": 303,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e331r-governed-surface-repair-2026-11-25/",
+   "merkle": "666961c3a73008d90857a54a214bbe56a1b36922b77e49547222eb92548832e2",
+   "sealed_at": "2026-11-25T23:40:34Z"
+  },
+  {
+   "seal": 304,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e333-audit-budget-2026-11-25/",
+   "merkle": "b502e3a0d9b95c42f816ba2a10acb0de653667e0a1719c67b1baddb9036ad956",
+   "sealed_at": "2026-11-25T23:47:51Z"
+  },
+  {
+   "seal": 307,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e331l-rule-leases-2026-11-25/",
+   "merkle": "333e2d130f19490363428fa31d564fb4356d62051ae8819a877218e86b47f00d",
+   "sealed_at": "2026-11-25T23:51:23Z"
+  },
+  {
+   "seal": 308,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e334-buying-disjointness-2026-11-25/",
+   "merkle": "e2b6f678f65595b8963639bb45a969486dd84947648f9c858fe4f2dfc015a820",
+   "sealed_at": "2026-11-25T23:56:45Z"
+  },
+  {
+   "seal": 309,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e333-transition-closure-2026-11-25/",
+   "merkle": "16730de9db75c2afda46bffb4b49a80df39071bd0f91ecbd6c5413ba9ca76c6c",
+   "sealed_at": "2026-11-25T23:56:54Z"
+  },
+  {
+   "seal": 311,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e336-pooled-audit-2026-11-26/",
+   "merkle": "24471f0f4d793ba3a6e69a8a90be20b6beb3ba541ca00f9783c9bf99dfb4e79b",
+   "sealed_at": "2026-11-26T00:04:48Z"
+  },
+  {
+   "seal": 312,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e335-pre-purchase-verification-2026-11-26/",
+   "merkle": "1198cd589fb95b7ed9ac877e6b0ea58f3e283c9e2951296a4853e13bf7d5dc8d",
+   "sealed_at": "2026-11-26T00:05:37Z"
+  },
+  {
+   "seal": 313,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e338-repeated-partitions-2026-11-26/",
+   "merkle": "bcbe6282e3d79c59006fe6e740bc2b3c5d1e24c07de7dc5ef1b3ef8d6d80fe38",
+   "sealed_at": "2026-11-26T00:33:05Z"
+  },
+  {
+   "seal": 314,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e339-cost-of-trust-2026-11-26/",
+   "merkle": "a811e5bafb4b6ca645541d6f08c2688960ae0a1d0c8d7ee4fcab6f93d55772b8",
+   "sealed_at": "2026-11-26T00:34:55Z"
+  },
+  {
+   "seal": 316,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e340-noisy-audit-2026-11-26/",
+   "merkle": "dc3c8221300b30545cabbe81d66c3095280a2395eb1536832610a0327cd91191",
+   "sealed_at": "2026-11-26T00:50:19Z"
+  },
+  {
+   "seal": 317,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e340p-certificate-pipeline-2026-11-26/",
+   "merkle": "e9ab35484ad25fedbc61b8f5862e7ff5b2e1cee13213bfca1f0702c17fc607f4",
+   "sealed_at": "2026-11-26T00:52:10Z"
+  },
+  {
+   "seal": 318,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e341-reread-split-2026-11-26/",
+   "merkle": "f98669f7979036e5adf4789ece3a95fe306fb31db6a161dacdabb2262bf389f3",
+   "sealed_at": "2026-11-26T00:59:58Z"
+  },
+  {
+   "seal": 319,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e341m-midpipeline-2026-11-26/",
+   "merkle": "1e1b08e8184b428574c9a1a60daf3a033fe03a2c9e76fa0dc2031779f166eb46",
+   "sealed_at": "2026-11-26T01:03:48Z"
+  },
+  {
+   "seal": 320,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e342-adaptive-cascade-2026-11-26/",
+   "merkle": "c486a7921dadcd96e3de0c04e7ecab04e849a554c2610f9cb40ec0cbeb20174b",
+   "sealed_at": "2026-11-26T01:16:32Z"
+  },
+  {
+   "seal": 322,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e342r-retry-policy-2026-11-26/",
+   "merkle": "f96c3e1123453519b32c4d479809ec209f8592d6312f610f44233ad07c5d3ab3",
+   "sealed_at": "2026-11-26T01:29:10Z"
+  },
+  {
+   "seal": 323,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e337-whole-class-certificate-2026-11-26/",
+   "merkle": "c38d744a2dbbed715470eeed562efe2a42093f3b485de851655a0f94e3711b2f",
+   "sealed_at": "2026-11-26T01:36:01Z"
+  },
+  {
+   "seal": 328,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e343-class-certificates-2026-11-26/",
+   "merkle": "2c99946960f00c3aee6354a411ba1aa892f261c574e31767e02660ad2ebd988e",
+   "sealed_at": "2026-11-26T03:07:44Z"
+  },
+  {
+   "seal": 330,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e343g-governed-identification-2026-11-26/",
+   "merkle": "32025e7486ce3bea649f81f377481c35105a7ce4b2e7352846dd95dde04145f6",
+   "sealed_at": "2026-11-26T03:11:29Z"
+  },
+  {
+   "seal": 331,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e343x-flaky-purchase-2026-11-26/",
+   "merkle": "cc91ea2ae48b7f5f044dd61bfcc42889dbab31401f78fc8f32fec56baedbb70b",
+   "sealed_at": "2026-11-26T03:13:05Z"
+  },
+  {
+   "seal": 332,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e344-refusal-guided-reread-2026-11-26/",
+   "merkle": "c3583470bf0ea7d2a5ad23b857a1cd51c4caa6387a9d2c65842465d4bc659f45",
+   "sealed_at": "2026-11-26T03:30:04Z"
+  },
+  {
+   "seal": 334,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e344p-cross-process-2026-11-26/",
+   "merkle": "9e4025acf74c51039b830d3afc8299772a5da80a0fffd84aa62c2f85d603fc52",
+   "sealed_at": "2026-11-26T03:41:38Z"
+  },
+  {
+   "seal": 335,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e345-repair-budget-2026-11-26/",
+   "merkle": "bb4b745dddb97da096fc16548aba4a7c456bf3134233f486e51661d2feb64943",
+   "sealed_at": "2026-11-26T03:46:26Z"
+  },
+  {
+   "seal": 337,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e346-exact-minimum-2026-11-26/",
+   "merkle": "a43ecd791d5f84ad9c8e256a1fb591622bd4ba47abb0b54720536be69661f553",
+   "sealed_at": "2026-11-26T03:56:37Z"
+  },
+  {
+   "seal": 338,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e345r-immediate-revocation-2026-11-26/",
+   "merkle": "6f490f00d6323441cf1fe350a6fcdfada7b71cf51c1e7ccb261c66d04144f70a",
+   "sealed_at": "2026-11-26T04:06:01Z"
+  },
+  {
+   "seal": 339,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e347-replacement-2026-11-26/",
+   "merkle": "1672b06d9f6cb60d43f70c019348e7884a300f3fb9d13f234c73ce88f5af6db7",
+   "sealed_at": "2026-11-26T04:12:26Z"
+  },
+  {
+   "seal": 340,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e348-robustness-ceiling-2026-11-26/",
+   "merkle": "00a71f061383fa6486d5968372db85c1f57042e2ad976ba528744f76a8965a2b",
+   "sealed_at": "2026-11-26T04:26:42Z"
+  },
+  {
+   "seal": 341,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e349-source-diversity-2026-11-26/",
+   "merkle": "6371e65d5fc85c1094821fe31b006abc2800e4fdba883f3187b296b8c555d3ea",
+   "sealed_at": "2026-11-26T04:32:01Z"
+  },
+  {
+   "seal": 342,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e346l-signed-lift-2026-11-26/",
+   "merkle": "3b0beee928cf130b939969e95120bdc03cee9cc8678a80340d19d79900bb0a32",
+   "sealed_at": "2026-11-26T04:42:38Z"
+  },
+  {
+   "seal": 350,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e351-live-assurance-2026-11-26/",
+   "merkle": "2a6029155b26c44dc3a145bf6dc843021ee6092a5c72c0e273ad4aa9e9dcae58",
+   "sealed_at": "2026-11-26T11:27:53Z"
+  },
+  {
+   "seal": 351,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e350g-lift-governance-2026-11-26/",
+   "merkle": "4e8d644a8f493a8af6811aefe08bd84442d9144e891638397efd58c39bdaf84a",
+   "sealed_at": "2026-11-26T11:34:20Z"
+  },
+  {
+   "seal": 354,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e350-regional-blindness-2026-11-26/",
+   "merkle": "c2c31d811e151ffb468048fe0316ac1a65446b5346328c26f7bcbc50388e6070",
+   "sealed_at": "2026-11-26T11:48:09Z"
+  },
+  {
+   "seal": 357,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e352-source-correlation-2026-11-26/",
+   "merkle": "83afd3c7a56e31d3379098abafc3d6599cfa6aa88a2d53ca30ab770ecd10d97f",
+   "sealed_at": "2026-11-26T11:49:33Z"
+  },
+  {
+   "seal": 362,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e352q-lift-quota-2026-11-26/",
+   "merkle": "dbb81789a4f84b138d07cccd898bfa5b935a91ac3c22cbeb7f23c56f8f69d5e5",
+   "sealed_at": "2026-11-26T11:52:38Z"
+  },
+  {
+   "seal": 363,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/pbft-safety-hardening-2026-11-26/",
+   "merkle": "864bf4747771d80b10d14fb2084b2515f87d925f01e4a99fe925f5f13f0c5541",
+   "sealed_at": "2026-11-26T11:54:56Z"
+  },
+  {
+   "seal": 364,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e353-drift-detection-2026-11-26/",
+   "merkle": "3a04e7205438d113e5eaad4ea405ae6ec921f1297553d6dcb905fdc07931112d",
+   "sealed_at": "2026-11-26T12:04:12Z"
+  },
+  {
+   "seal": 365,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e353p-signed-policy-2026-11-26/",
+   "merkle": "305eced36924896bf03f4f99a650731e5610671ee3530261ef606bf86ce3b570",
+   "sealed_at": "2026-11-26T12:10:54Z"
+  },
+  {
+   "seal": 366,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e354b-pbft-monotonic-safety-2026-11-26/",
+   "merkle": "267e154147e4ef16089b34faa198e5850d654cefbf7990c84f52434fdd9dce3e",
+   "sealed_at": "2026-11-26T12:21:23Z"
+  },
+  {
+   "seal": 367,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e354-out-of-class-2026-11-26/",
+   "merkle": "169aeb52c4bd7ad0553ee71081ac8a55674b0b422133b0d111bd10ebc1df42c1",
+   "sealed_at": "2026-11-26T12:22:48Z"
+  },
+  {
+   "seal": 368,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e354p-policy-bound-ledger-2026-11-26/",
+   "merkle": "4d6962e99c36c05c43ea9f3312dfb407441ddec0bd8bcb62550db2a2162a891a",
+   "sealed_at": "2026-11-26T12:28:14Z"
+  },
+  {
+   "seal": 369,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e355a-pbft-anchored-ledger-2026-11-26/",
+   "merkle": "f713b58688e406eed68ec897445af134e516e47ac6506529eecad5cc370510bb",
+   "sealed_at": "2026-11-26T12:43:43Z"
+  },
+  {
+   "seal": 370,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e356-superorganism-name-2026-11-26/",
+   "merkle": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+   "sealed_at": "2026-11-26T12:48:34Z"
+  },
+  {
+   "seal": 372,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e357a-anchor-before-accept-2026-11-26/",
+   "merkle": "b58a07252b49daeb457a37bae6ffc7da225fb18f86ea976d4451b3d06206936b",
+   "sealed_at": "2026-11-26T12:56:53Z"
+  },
+  {
+   "seal": 373,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e357-superorganism-docket-2026-11-26/",
+   "merkle": "7ade9e387cc35ef934e5bc7daea68278a0f55bebf21bc999eadf029e37515fa2",
+   "sealed_at": "2026-11-26T13:02:44Z"
+  },
+  {
+   "seal": 375,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e358c-governed-recovery-2026-11-26/",
+   "merkle": "af897ceff15c4bd7b1f0c449052aaaa46843e427f7e8162bcc730cbad13eced0",
+   "sealed_at": "2026-11-26T13:10:43Z"
+  },
+  {
+   "seal": 376,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e358-two-layer-drift-2026-11-26/",
+   "merkle": "191527f07ad3ecfd525372a12592fdd92b7fe1a58b7b8911a7ae4ecb29092cfe",
+   "sealed_at": "2026-11-26T13:10:56Z"
+  },
+  {
+   "seal": 377,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e358s-surface-convergence-2026-11-26/",
+   "merkle": "d8eb7f41c55ac10623d73fe72f1500b86c9555250ca1363f94714c1a502f8d0d",
+   "sealed_at": "2026-11-26T13:13:47Z"
+  },
+  {
+   "seal": 378,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e359-quorum-law-2026-11-26/",
+   "merkle": "838b53af9a4e603d75187d2ad4f8f80165ae5ba709608c45108739c1c4f4a432",
+   "sealed_at": "2026-11-26T13:14:57Z"
+  },
+  {
+   "seal": 379,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e360r-policy-admin-rotation-2026-11-26/",
+   "merkle": "1e26edceb53a7a34740f59e8c981e2444252b3b7e8e8ec75e955d248ec084cd9",
+   "sealed_at": "2026-11-26T13:24:32Z"
+  },
+  {
+   "seal": 380,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e360-quorum-law-live-2026-11-26/",
+   "merkle": "ec633f001bd0362cbbff0d6025045de3d190da1b7e984ce8c15da6a032909e36",
+   "sealed_at": "2026-11-26T13:24:40Z"
+  },
+  {
+   "seal": 381,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e361-cost-curve-2026-11-26/",
+   "merkle": "a3895fe6dabc54ae02fb9c1f9b09cfa88aed0210f7fd2d7c93ae11f20feb13b8",
+   "sealed_at": "2026-11-26T13:31:53Z"
+  },
+  {
+   "seal": 382,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e361r-detection-recovery-2026-11-26/",
+   "merkle": "1f78629eddc97939140385c289eaf76360f7ae5f86c0fd1465fbca4e379a5664",
+   "sealed_at": "2026-11-26T13:39:17Z"
+  },
+  {
+   "seal": 383,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e362-targeted-quorum-2026-11-26/",
+   "merkle": "abb5d56518238f32ccfe40903488b14abd71965a1246bbb6643e8e4f91e37865",
+   "sealed_at": "2026-11-26T13:47:45Z"
+  },
+  {
+   "seal": 384,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e362b-batched-anchor-2026-11-26/",
+   "merkle": "3b82fefc1f8745b12eae955151e1eb92bbe67d37274593845b70319039777407",
+   "sealed_at": "2026-11-26T13:48:42Z"
+  },
+  {
+   "seal": 386,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e363l-recovery-lease-2026-11-26/",
+   "merkle": "4017619572ea32ebfc906b661c945fdf7fb2fddb5bcd74cc56093f7d2053cd54",
+   "sealed_at": "2026-11-26T13:59:09Z"
+  },
+  {
+   "seal": 387,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e363-audit-quorum-2026-11-26/",
+   "merkle": "6bd58f193ddc1ee24124674069af8a1224175dc2aa1f31ee496c1374e9da8536",
+   "sealed_at": "2026-11-26T14:00:52Z"
+  },
+  {
+   "seal": 388,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e363a-self-healing-colony-2026-11-26/",
+   "merkle": "2d232abbf0a7896dc24a3b2a9977273b2518af954d908ed5b1ae99841b8a7d28",
+   "sealed_at": "2026-11-26T14:07:09Z"
+  },
+  {
+   "seal": 389,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e364-schedule-timing-2026-11-26/",
+   "merkle": "db72dc675850c9331107935f331ce74ee81d38771e62a0e92582213a0a7cdc1c",
+   "sealed_at": "2026-11-26T14:13:21Z"
+  },
+  {
+   "seal": 390,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e365-superorganism-doctrine-2026-11-26/",
+   "merkle": "94b79119758d445eba07add997924e2b29e691fdfa2a536804ac66e5b047572c",
+   "sealed_at": "2026-11-26T14:17:48Z"
+  },
+  {
+   "seal": 391,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e366-independence-2026-11-26/",
+   "merkle": "28be4c9cd7aa1ca946b4e2173d17c460fb084ffe34c7a1cabc23fbe5ecd8f4d5",
+   "sealed_at": "2026-11-26T14:27:14Z"
+  },
+  {
+   "seal": 392,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e367-fallible-anchor-quorum-2026-11-26/",
+   "merkle": "356fdc88dfec3bc6710384fef7519eab9dc4e561b3ea8e7ce7ef649f8bc29dcb",
+   "sealed_at": "2026-11-26T14:29:46Z"
+  },
+  {
+   "seal": 394,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e368-correlated-audit-2026-11-26/",
+   "merkle": "1309de78f92492867b4d69b3912c94209e7b41f6e9858889f915d9b829981fda",
+   "sealed_at": "2026-11-26T14:57:24Z"
+  },
+  {
+   "seal": 395,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e368x-exception-recovery-2026-11-26/",
+   "merkle": "7a401753e0975f39df5c80bf1c94093daca27f25a4916ef0164bdbd4e7336edd",
+   "sealed_at": "2026-11-26T14:57:48Z"
+  },
+  {
+   "seal": 396,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e368a-common-mode-limit-2026-11-26/",
+   "merkle": "42b038e5e1ce364c444c588b36386d39eb77ca1dd0404a22c6f1cb9fd9580796",
+   "sealed_at": "2026-11-26T14:58:25Z"
+  },
+  {
+   "seal": 397,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e370-superorganism-doctrine-v2-2026-11-26/",
+   "merkle": "ebbe3ba5885dd7f0523cf4c64e6bf0d1829b4128d8e1da54c2918320e3265f69",
+   "sealed_at": "2026-11-26T15:09:36Z"
+  },
+  {
+   "seal": 398,
+   "verdict": "DENIED",
+   "bundle": "https://clawx.click/evidence/e369-flat-budget-2026-11-26.denied-398/",
+   "merkle": "e0e367b9c5995c2884b592c50854fa47b58dac192a9fd28d5a57e5bc0ada19bd",
+   "sealed_at": ""
+  },
+  {
+   "seal": 399,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e371a-common-mode-limit-2026-11-26/",
+   "merkle": "cd8b8117a2fd6986fd95a841f8f3923151a89e5a36b8d2dea420ad83d4f48f39",
+   "sealed_at": "2026-11-26T15:25:38Z"
+  },
+  {
+   "seal": 400,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e369u-exception-union-2026-11-26/",
+   "merkle": "1834970c1b6545a83bd7695569f49da7e196d36a9e82a6c8618693ac3ea1a68c",
+   "sealed_at": "2026-11-26T15:26:01Z"
+  },
+  {
+   "seal": 402,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e368b-synchronous-batch-anchor-2026-11-26/",
+   "merkle": "e9f68390c4cc55b9ef26b3a07cfefa2caf5c4b4595e7d6d4dcb47e4bcf7b08c3",
+   "sealed_at": "2026-11-26T15:28:24Z"
+  },
+  {
+   "seal": 403,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e371-superorganism-lab-2026-11-26/",
+   "merkle": "37c7fcf0a511917b52f9dbc84e48742a96c5d98a80162a6be54c390ea9659da7",
+   "sealed_at": "2026-11-26T15:29:06Z"
+  },
+  {
+   "seal": 404,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e369-flat-budget-2026-11-26/",
+   "merkle": "34926c43f5813e287803379654d4147f9cc56a1530b389dac8a241cd007a34e9",
+   "sealed_at": "2026-11-26T15:35:55Z"
+  },
+  {
+   "seal": 406,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e372n-noisy-union-lease-2026-11-26/",
+   "merkle": "c9340b0f8eaa9e812d9051ebc5e8e0953387b59d9dbc76ac62421dd6396b5603",
+   "sealed_at": "2026-11-26T15:59:09Z"
+  },
+  {
+   "seal": 407,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e372u-unidentifiable-2026-11-26/",
+   "merkle": "1c5587e58dd28b06ef3d38aa5c17744cafa509cd00b4c09b402e7c383292e846",
+   "sealed_at": "2026-11-26T16:02:35Z"
+  },
+  {
+   "seal": 408,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e372a-source-independence-2026-11-26/",
+   "merkle": "14f613b4f8c3be1055938fee424d83f14617142564340223bdaee2d9e86fb108",
+   "sealed_at": "2026-11-26T16:02:58Z"
+  },
+  {
+   "seal": 409,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e372t-transient-drift-2026-11-26/",
+   "merkle": "4e8086fcc8c3af66ae90970f4b51d36ae4de99ad22bd8a745737d4e35a446097",
+   "sealed_at": "2026-11-26T16:14:38Z"
+  },
+  {
+   "seal": 410,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e373d-cross-process-batch-2026-11-26/",
+   "merkle": "e0664d56ab51d7f21505c140a9be3cb989846a3dae620b2cff891404f070b417",
+   "sealed_at": "2026-11-26T16:15:43Z"
+  },
+  {
+   "seal": 411,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e373a-correlation-curve-2026-11-26/",
+   "merkle": "0845ec8c2dd503b1c7a16d066619eb8d816e2e393cf6cd482a06f63d4eccba37",
+   "sealed_at": "2026-11-26T16:34:07Z"
+  },
+  {
+   "seal": 412,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e374c-read-independence-2026-11-26/",
+   "merkle": "fc9a0184b0cfa809c8a501ad7ef786fb4182463cf0fb604e1b7a42a1cf030b23",
+   "sealed_at": "2026-11-26T16:43:54Z"
+  },
+  {
+   "seal": 413,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e375-used-set-law-2026-11-26/",
+   "merkle": "750ec7631b7f8fc57e32286092de6fed8eaa3e744e12c838a6868e199a683287",
+   "sealed_at": "2026-11-26T16:49:47Z"
+  },
+  {
+   "seal": 415,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e374a-source-diversity-2026-11-26/",
+   "merkle": "50efdeebd602267fc28c2c6fa851f63327fb2c3b11ba77cea96a56efb42b7955",
+   "sealed_at": "2026-11-26T16:50:22Z"
+  },
+  {
+   "seal": 417,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e374-discrete-ast-rsi-transfer-2026-11-26/",
+   "merkle": "c8a7cec3d053ae3c549f1ecb68f2e3ededad9b34d6f920ad5c1741ba76ea9a22",
+   "sealed_at": "2026-11-26T16:54:21Z"
+  },
+  {
+   "seal": 418,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e374l-leased-queue-2026-11-26/",
+   "merkle": "43f078230b4222dc33345a3ba8383e160c63d857ebcc10de31ba03ad74b778f3",
+   "sealed_at": "2026-11-26T16:54:35Z"
+  },
+  {
+   "seal": 419,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e376n-noise-curve-2026-11-26/",
+   "merkle": "40dd13daa1757d65d9393ed4fb97ae5f7a890c5ee03dee8dbe5f05f2308f8b3d",
+   "sealed_at": "2026-11-26T17:04:24Z"
+  },
+  {
+   "seal": 420,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e376-discrete-ast-meta-rsi-transfer-2026-11-26/",
+   "merkle": "cca2f0756a4cc8969b03063338ca11bdf9cf76da0a0eaf6f7da8c61acebca9e2",
+   "sealed_at": "2026-11-26T17:05:05Z"
+  },
+  {
+   "seal": 421,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e376a-source-diversity-powered-2026-11-26/",
+   "merkle": "3468ca3d08b5a6623c7bc60b92d7ba365469952b1d023e1e3bab6fab2d3e6122",
+   "sealed_at": "2026-11-26T17:05:42Z"
+  },
+  {
+   "seal": 422,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e377r-receipt-store-2026-11-26/",
+   "merkle": "e18caff0a5f05ee45dfb18243ebc8bc03bb63d0439915c6598d6e54f24f45d0a",
+   "sealed_at": "2026-11-26T17:08:53Z"
+  },
+  {
+   "seal": 423,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e378s-fallible-second-source-2026-11-26/",
+   "merkle": "b51f7b6d5e84a2351301d1e53bcec8c4a3048d1e98dbf5da5d50605a5a2df0c5",
+   "sealed_at": "2026-11-26T17:17:39Z"
+  },
+  {
+   "seal": 424,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e378q-digest-index-2026-11-26/",
+   "merkle": "9efee9f949c1f91c6b6575785d995a1065e4628f0f603e533583545b7dc26e33",
+   "sealed_at": "2026-11-26T17:21:17Z"
+  },
+  {
+   "seal": 425,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e377-powered-ast-meta-rsi-transfer-2026-11-26/",
+   "merkle": "4236fe60950116d8e4b47c02125f2afb789575d37456cf72be79ab8391932eb5",
+   "sealed_at": "2026-11-26T17:25:07Z"
+  },
+  {
+   "seal": 426,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e376m-minimax-allocation-2026-11-26/",
+   "merkle": "6394e3460c1f1467a146261121ed06394dcac842c6f5032e1c87d6450aef66ad",
+   "sealed_at": "2026-11-26T17:26:26Z"
+  },
+  {
+   "seal": 428,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e379m-certainty-without-truth-2026-11-26/",
+   "merkle": "8fafafa82037b1b8cd7ddf5d17a1d4a133d7d1e2b892a2c2a4b334639709ba67",
+   "sealed_at": "2026-11-26T17:31:36Z"
+  },
+  {
+   "seal": 429,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e378a-effect-size-2026-11-26/",
+   "merkle": "6da9dfab2caa5d4996eb270f4ef7d14fe983b47bad3ac3d95ff59e500cfa0b34",
+   "sealed_at": "2026-11-26T17:33:39Z"
+  },
+  {
+   "seal": 431,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e380m-shared-memory-2026-11-26/",
+   "merkle": "5fa921b639b602fc7db444b490a923cf4b6d6242ceb60d889ed23625db9064f7",
+   "sealed_at": "2026-11-26T18:10:09Z"
+  },
+  {
+   "seal": 432,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e381m-shared-memory-missions-2026-11-26/",
+   "merkle": "7719d8171ed7777c11d597552088e4b8395bf92cbe293705ab23e3cf6f6dc118",
+   "sealed_at": "2026-11-26T18:10:23Z"
+  },
+  {
+   "seal": 433,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e382m-writer-quorum-2026-11-26/",
+   "merkle": "5456ff55dd04d390a95ab413a16b4b23442ec71898ac2d8326f58d07a0da09a1",
+   "sealed_at": "2026-11-26T18:29:52Z"
+  },
+  {
+   "seal": 434,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e383m-durable-memory-2026-11-26/",
+   "merkle": "3f8c34a7063eafc88c03a736798651cb891f5133bd1fc0d5c06f2ed938c7bcbf",
+   "sealed_at": "2026-11-26T18:29:52Z"
+  },
+  {
+   "seal": 435,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e382-memory-equivocation-2026-11-26/",
+   "merkle": "08c0c117e29786a1bd9a443ed64b3278cf5e42870d5c400150390d0c0d85c9a4",
+   "sealed_at": "2026-11-26T18:29:52Z"
+  },
+  {
+   "seal": 436,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e382f-federated-memory-2026-11-26/",
+   "merkle": "f6ab17da4e21e5e10a0eec36bc4bdef7ebe6662add89a4f62a6768be9689a102",
+   "sealed_at": "2026-11-26T18:30:40Z"
+  },
+  {
+   "seal": 437,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e391m-quorum-sealed-memory-2026-11-26/",
+   "merkle": "7dd4f5f3ff9b3ae3271edd4b9788882e4ec133c980af33dda7136af0a24ae929",
+   "sealed_at": "2026-11-26T18:31:09Z"
+  },
+  {
+   "seal": 438,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e383-closed-loop-meta-rsi-python-repair-2026-11-26/",
+   "merkle": "df24a56c18a5a341e3f6c4b451e2c97e35bd3f6993a5e3e45fb7474ccb0cdd52",
+   "sealed_at": "2026-11-26T18:41:53Z"
+  },
+  {
+   "seal": 439,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e384m-effect-intent-2026-11-26/",
+   "merkle": "936dab02626f54d45a1966b8e751d6c619a70fce391db82e27c2c6e58b1c714f",
+   "sealed_at": "2026-11-26T18:43:54Z"
+  },
+  {
+   "seal": 440,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e392a-disagreement-audit-2026-11-26/",
+   "merkle": "afcf39bcc6873e6c4c2dbf86de6adcd89a1d2f61f168ed09e8772763e7b72422",
+   "sealed_at": "2026-11-26T18:44:08Z"
+  },
+  {
+   "seal": 442,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e384f-durable-federated-memory-2026-11-26/",
+   "merkle": "73e4909c80de541b9fac9b3f2f97cd5b870ede2b4d2f3d54d6a6a382ef8ca78a",
+   "sealed_at": "2026-11-26T18:46:11Z"
+  },
+  {
+   "seal": 443,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e392m-two-host-memory-2026-11-26/",
+   "merkle": "8b59b481051325725a1527c662e5ee968aad5469aca2494ad80d531ed1a728d0",
+   "sealed_at": "2026-11-26T18:48:14Z"
+  },
+  {
+   "seal": 445,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e385-anchor-lag-window-2026-11-26/",
+   "merkle": "c4357114e240e7bbba495029748a40ffe73d7de257e719d2b1dacb019deb6bc8",
+   "sealed_at": "2026-11-26T18:51:20Z"
+  },
+  {
+   "seal": 447,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e394m-compaction-2026-11-26/",
+   "merkle": "1b8b2eeae73c8d9eab33a97ce2b1bf8dab1c1e352f401d0722265f47a18134d9",
+   "sealed_at": "2026-11-26T18:58:22Z"
+  },
+  {
+   "seal": 448,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e386f-cross-domain-conflict-2026-11-26/",
+   "merkle": "dba3578a84aa0fab243580223fc0e63ad78c48194ef270437448758e4f45c6e4",
+   "sealed_at": "2026-11-26T18:59:38Z"
+  },
+  {
+   "seal": 449,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e393s-shared-memory-doctrine-2026-11-26/",
+   "merkle": "a7c7169c51f52073aaeb42d351cd041b70a5e8a35842b63ec793f89b26cbba6d",
+   "sealed_at": "2026-11-26T18:59:46Z"
+  },
+  {
+   "seal": 450,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e393m-quorum-ordered-memory-2026-11-26/",
+   "merkle": "50dcf710fa7d0477737fac028f8f0246a82c71a8a67e7851e0f76335167f44e2",
+   "sealed_at": "2026-11-26T19:03:48Z"
+  },
+  {
+   "seal": 451,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e387-anchor-quorum-2026-11-26/",
+   "merkle": "497887461cdb41d43630eea2d84890101e6f345e24de5c7931c55d1b319e1aad",
+   "sealed_at": "2026-11-26T19:07:32Z"
+  },
+  {
+   "seal": 453,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e395m-selective-disclosure-2026-11-26/",
+   "merkle": "e1587d4238f882b67f242d5711fd4f2b8e9077c503900cc07400aab8b2073939",
+   "sealed_at": "2026-11-26T19:13:23Z"
+  },
+  {
+   "seal": 454,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e396r-replicated-apply-2026-11-26/",
+   "merkle": "8a9e81cf7954043e7e58653e9b17b9fec24d8e7f92faadd175fc3664af55e959",
+   "sealed_at": "2026-11-26T19:15:37Z"
+  },
+  {
+   "seal": 455,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e387f-fallible-conflict-auditor-2026-11-26/",
+   "merkle": "54437d6bf6f1c73b65bc1db4f4688424310fabcd519558987a6474dc26b05e93",
+   "sealed_at": "2026-11-26T19:16:53Z"
+  },
+  {
+   "seal": 456,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e388-quorum-frontier-2026-11-26/",
+   "merkle": "e0337740883a9b2fe7e4ee125a24bbe2a6383d4ecb1b4ad4b29b0d7e1a486501",
+   "sealed_at": "2026-11-26T19:24:44Z"
+  },
+  {
+   "seal": 458,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e397r-per-replica-proofs-2026-11-26/",
+   "merkle": "4a2c24cf526611eada7b32fe1a1a616cb870ff8d83d7c0f7e7a11a30be4f9e1f",
+   "sealed_at": "2026-11-26T19:31:30Z"
+  },
+  {
+   "seal": 459,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e397m-client-enforced-scope-2026-11-26/",
+   "merkle": "be1235930059f9fec09945a0866308af17bd8c72ac692d03aaa43262e88da7b0",
+   "sealed_at": "2026-11-26T19:34:45Z"
+  },
+  {
+   "seal": 462,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e398m-revocation-freshness-2026-11-26/",
+   "merkle": "464da062e9b9201dc4e8a467e3dcdd6d23806382cbfbc4c086a6152604b625c9",
+   "sealed_at": "2026-11-26T19:58:12Z"
+  },
+  {
+   "seal": 463,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e389-correlated-failures-2026-11-26/",
+   "merkle": "e80cda2d606dc1f9c474ab68a04ced98cb9e04be4be6ffd019564bbc7dc8442f",
+   "sealed_at": "2026-11-26T20:01:14Z"
+  },
+  {
+   "seal": 464,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e399r-cross-host-proof-2026-11-26/",
+   "merkle": "ccf0388fa5d9484dcfa84e37e4cfb0a555d43e883a45659dcc608f949d040412",
+   "sealed_at": "2026-11-26T20:01:22Z"
+  },
+  {
+   "seal": 466,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e400r-chained-epochs-2026-11-26/",
+   "merkle": "b7f61ae134ba91b53f1271071ce0faa69a430f4121220f957a2bed8e000ccded",
+   "sealed_at": "2026-11-26T20:09:37Z"
+  },
+  {
+   "seal": 467,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e400c-public-credibility-2026-11-26/",
+   "merkle": "67d2b272ec6ac8512bb46769d5fba46082b3ee47952247a10ab5376a68950533",
+   "sealed_at": "2026-11-26T20:13:43Z"
+  },
+  {
+   "seal": 469,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e401-epoch-key-continuity-2026-11-26/",
+   "merkle": "44881ddcaa2b676c8ca551e42f55b12a544c1d98185cec6d095b71f4b6e29d4d",
+   "sealed_at": "2026-11-26T20:18:51Z"
+  },
+  {
+   "seal": 472,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e402r-cross-host-epochs-2026-11-26/",
+   "merkle": "1d65aada7ec86ab2767a1e8d765f6d8fb0562c003a4aeb290b6cc2b4a8867c8d",
+   "sealed_at": "2026-11-26T20:20:35Z"
+  },
+  {
+   "seal": 473,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e401m-grant-attenuation-2026-11-26/",
+   "merkle": "598d02f67cde0c362ae3f0623a4b58de9350e3ad8d606990dffd419cc3b3c21c",
+   "sealed_at": "2026-11-26T20:23:11Z"
+  },
+  {
+   "seal": 474,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e402c-identity-regeneration-2026-11-26/",
+   "merkle": "137942a34582ffaa18c20a94a25d491f6ec24269b495032934d414406cbbf85c",
+   "sealed_at": "2026-11-26T20:29:16Z"
+  },
+  {
+   "seal": 475,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e398q-qualifier-integrity-2026-11-26/",
+   "merkle": "30832b733b6f7424c333ebc930dd1ce7cdd037b6ec229e0025e80d493f7e0a69",
+   "sealed_at": "2026-11-26T20:41:55Z"
+  },
+  {
+   "seal": 553,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e403m-governed-memory-rsi-2026-11-27/",
+   "merkle": "7924dc72d6e0bfc94d67abe739f3699353b668eca801dde2f2be3aec582a0282",
+   "sealed_at": "2026-11-27T12:30:57Z"
+  },
+  {
+   "seal": 554,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e408r-shared-memory-rsi-2026-11-27/",
+   "merkle": "cef2d260871d39f03f7d95c15615aaedb9fb624fb2a1f78f58dbb399e5cddd81",
+   "sealed_at": "2026-11-27T12:38:51Z"
+  },
+  {
+   "seal": 555,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e404m-shared-memory-rsi-drift-2026-11-26/",
+   "merkle": "ca9297476318656b0c04afa3a68de1c12626a24ab4385bfc6ec67bbc27620a37",
+   "sealed_at": "2026-11-27T12:45:55Z"
+  },
+  {
+   "seal": 557,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/shared-memory-rsi-2026-11-27/",
+   "merkle": "250b682682616ce45a8b579ac875ce3043fa30fa3f4ebdd9e51296385ffd7af5",
+   "sealed_at": "2026-11-27T12:55:43Z"
+  },
+  {
+   "seal": 558,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e410m-shared-memory-rsi-2026-11-27/",
+   "merkle": "432ab0a5770669e9388a53739ff909f82da986623cf8477904d52f66a65e7f6b",
+   "sealed_at": "2026-11-27T12:57:48Z"
+  },
+  {
+   "seal": 559,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e417m-cross-host-memory-rsi-2026-11-27/",
+   "merkle": "5ad97bf6436b32cd54797e7bf48ee1c3a47b58a11e37234747e8e0b963b71605",
+   "sealed_at": "2026-11-27T13:05:15Z"
+  },
+  {
+   "seal": 560,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e412m-verified-memory-2026-11-27/",
+   "merkle": "f7646f20858e0e8485985673a0978b12fc6ad67aa7c15e25cf98130539c1b9d0",
+   "sealed_at": "2026-11-27T13:06:37Z"
+  },
+  {
+   "seal": 562,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e416r-code-rsi-crosshost-2026-11-27/",
+   "merkle": "1f93eb05be5fa76230284a4f5ffb9013d08226438655b4d9799e5408dcb1b147",
+   "sealed_at": "2026-11-27T13:14:16Z"
+  },
+  {
+   "seal": 563,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e405m-drift-breaks-champion-2026-11-27/",
+   "merkle": "462aad994c76f267c7cb24df78a52c03615d9023c0da89be031f7ce7e367b8c0",
+   "sealed_at": "2026-11-27T13:15:11Z"
+  },
+  {
+   "seal": 564,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e411m-dedup-shared-memory-rsi-2026-11-27/",
+   "merkle": "9db20759f24e2bae36d25c0d9a7a10cd674ed07f0b9d55501075cae9a3cc2451",
+   "sealed_at": "2026-11-27T13:15:48Z"
+  },
+  {
+   "seal": 565,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e414q-byzantine-tolerance-2026-11-27/",
+   "merkle": "27a1c218af99467874891e502f7fc431610289bacf1b7d497bd83fdf47c5a205",
+   "sealed_at": "2026-11-27T13:25:02Z"
+  },
+  {
+   "seal": 566,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e405x-controlled-drift-2026-11-27/",
+   "merkle": "4bce92c5bbef71e263fbe6e7835e71f13969574705c5691d627c69201209133d",
+   "sealed_at": "2026-11-27T13:27:05Z"
+  },
+  {
+   "seal": 567,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e418m-partition-recovery-2026-11-27/",
+   "merkle": "b6dda320438dc65e03fea260ac9e85a01293018015c17a515eaafe56e4a71777",
+   "sealed_at": "2026-11-27T13:29:02Z"
+  },
+  {
+   "seal": 568,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/shared-memory-rsi-borrow-2026-11-27/",
+   "merkle": "0326850615cb6c4528415dd6033406dcaeeccaccb92a0de3f44d72f2e5ade886",
+   "sealed_at": "2026-11-27T13:33:31Z"
+  },
+  {
+   "seal": 570,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e405z-frozen-exploration-2026-11-27/",
+   "merkle": "21bd2ff17f92cd7138cb97e135331d9c346c5f5a34bee263955b648431ef0cab",
+   "sealed_at": "2026-11-27T13:35:53Z"
+  },
+  {
+   "seal": 571,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e413m-verified-memory-2026-11-27/",
+   "merkle": "c18c545c2bf434daf70a82d6c349a3d33503c3d2aefe16e2b290530d2f2268f1",
+   "sealed_at": "2026-11-27T13:37:38Z"
+  },
+  {
+   "seal": 573,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e421d-three-host-distributed-2026-11-27/",
+   "merkle": "bbe9316380604e49ce69563747dd66d0d29ae4e1d28cc325d2f4c392d8faf55a",
+   "sealed_at": "2026-11-27T14:31:56Z"
+  },
+  {
+   "seal": 575,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e420m-division-of-labour-2026-11-27/",
+   "merkle": "9c715c95bf4b3c0e881dc3ffdba1695920b1a4b4d5219170e742a07375f11c03",
+   "sealed_at": "2026-11-27T15:01:19Z"
+  },
+  {
+   "seal": 576,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e420x-cross-mission-memory-2026-11-27/",
+   "merkle": "da1bd8741fa1e132fbf3af25f7c1b76a24fa1b2a890210417b60933d9cb0155c",
+   "sealed_at": "2026-11-27T15:02:59Z"
+  },
+  {
+   "seal": 577,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e419s-memory-scaling-law-2026-11-27/",
+   "merkle": "a2ceee7fc85594a3827edc617f987ab4d6bd35778883ae6ebc0895ea7e46b556",
+   "sealed_at": "2026-11-27T15:05:49Z"
+  },
+  {
+   "seal": 580,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/smf-frontier-law-2026-11-27/",
+   "merkle": "f221d023ec817e842da05217b45bf246b97f670271c8af7ede8a530705aecbc0",
+   "sealed_at": "2026-11-27T15:17:30Z"
+  },
+  {
+   "seal": 581,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/quorum-memory-rsi-2026-11-27/",
+   "merkle": "55d1695411eb08b10ee26cec383fa27403548e35302e76c673a979da19dc27cd",
+   "sealed_at": "2026-11-27T15:18:47Z"
+  },
+  {
+   "seal": 582,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e422n-negative-knowledge-2026-11-27/",
+   "merkle": "a7d54b9770eddf4ea50235edca47db6b3f5f840b33dde94303692bb2359a0def",
+   "sealed_at": "2026-11-27T15:20:11Z"
+  },
+  {
+   "seal": 583,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e422m-experiment-coordination-2026-11-27/",
+   "merkle": "688a63910b203efeba82da142130e35e446eb4434ecbbeadf647a9dee4f626b2",
+   "sealed_at": "2026-11-27T15:21:25Z"
+  },
+  {
+   "seal": 584,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e422c-rule-consensus-2026-11-27/",
+   "merkle": "4a138555e564308a032e52b9015e2a9b56b7c463c160a114f52c7f4f19754b30",
+   "sealed_at": "2026-11-27T15:23:41Z"
+  },
+  {
+   "seal": 585,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e423r-ranking-reliability-2026-11-27/",
+   "merkle": "407c15d25732837340af5842afb383d3bad92d344bf48905aa3891dd977707e4",
+   "sealed_at": "2026-11-27T15:27:59Z"
+  },
+  {
+   "seal": 587,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/prsi-portfolio-2026-11-27/",
+   "merkle": "f71bd558fbe0bb6b09cb76347942eed6ecded11d627d9341857794bc40ad9d18",
+   "sealed_at": "2026-11-27T15:52:58Z"
+  },
+  {
+   "seal": 588,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e423n-auditor-quorum-2026-11-27/",
+   "merkle": "48e55db701b9e1c58e68a68b14690906e97cca09ce8b4459c5d0cfd0d2bd258c",
+   "sealed_at": "2026-11-27T15:57:41Z"
+  },
+  {
+   "seal": 589,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e425-ledger-2026-11-27/",
+   "merkle": "6970134b9fabcbe3c0236072d0a5fb0346fdf78048b45c7ed04d21990ed8ce61",
+   "sealed_at": "2026-11-27T16:12:18Z"
+  },
+  {
+   "seal": 590,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e424n-working-set-2026-11-27/",
+   "merkle": "1ad14bc7a0756cfbb464dc4b7bf0ff6fec8d857730862a8ded15362047d9e85d",
+   "sealed_at": "2026-11-27T16:24:22Z"
+  },
+  {
+   "seal": 591,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e426-cbt-2026-11-27/",
+   "merkle": "5d109a4d88af9fd2c47cc4429eee783956cab24ef8fa9fb472da3a06a4775886",
+   "sealed_at": "2026-11-27T16:25:04Z"
+  },
+  {
+   "seal": 592,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e427n-byzantine-index-2026-11-27/",
+   "merkle": "ef84ceaff7b0afca58c0e7e6790abd4c9be9ec5b5ba3b1a2259bbeca3463970e",
+   "sealed_at": "2026-11-27T16:36:29Z"
+  },
+  {
+   "seal": 593,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e427-loss-2026-11-27/",
+   "merkle": "5ce1f92326bb531849b20c126d8162bb0d9f906a38d1fb09aadb2a59582bb7e4",
+   "sealed_at": "2026-11-27T16:37:11Z"
+  },
+  {
+   "seal": 594,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e424m-portfolio-promotion-2026-11-27/",
+   "merkle": "941cb8c68ae625f8cc80ae66ae606a4470169c851fbb93cc8e18e402563e9aec",
+   "sealed_at": "2026-11-27T16:38:49Z"
+  },
+  {
+   "seal": 596,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e428m-audit-routing-2026-11-27/",
+   "merkle": "00ef46ebe182384c3d888a52e6780c8a5fe671c561eda33dabb0d0ffd0e17488",
+   "sealed_at": "2026-11-27T17:05:05Z"
+  },
+  {
+   "seal": 597,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e429-r-2026-11-27/",
+   "merkle": "999e6b52aaaa9a096674c8255feda5f47ec533301c5562ae56fd939464ee1661",
+   "sealed_at": "2026-11-27T17:05:58Z"
+  },
+  {
+   "seal": 598,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e428n-verified-retrieval-2026-11-27/",
+   "merkle": "3d262fad6bc38b2c99cd62a6c92c1efd2527425b820d56421eefdc269813c456",
+   "sealed_at": "2026-11-27T17:08:40Z"
+  },
+  {
+   "seal": 599,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e430-a-2026-11-27/",
+   "merkle": "5055ee3f0532cb4c0ff77b511aca71169f37345698242f13937e02d837000097",
+   "sealed_at": "2026-11-27T17:16:06Z"
+  },
+  {
+   "seal": 600,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e429m-audience-independence-2026-11-27/",
+   "merkle": "b45e5d53153625da8bd962bd1d267e0f8e3d05980b68d7362477ee8648e8834f",
+   "sealed_at": "2026-11-27T17:17:38Z"
+  },
+  {
+   "seal": 601,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e429n-authoritative-payloads-2026-11-27/",
+   "merkle": "5fd0c6d0ab2d44ec81db11cbad453f17d9baf245853c4694a38b71e425aed1a8",
+   "sealed_at": "2026-11-27T17:18:20Z"
+  },
+  {
+   "seal": 602,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e429m-auditor-independence-2026-11-27/",
+   "merkle": "b45e5d53153625da8bd962bd1d267e0f8e3d05980b68d7362477ee8648e8834f",
+   "sealed_at": "2026-11-27T17:19:28Z"
+  },
+  {
+   "seal": 603,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e422x-colony-signal-2026-11-27/",
+   "merkle": "46249f61260aa4024f5ae71dc47baa5f6ddf0c29336195e1f5a1fd6113e65009",
+   "sealed_at": "2026-11-27T17:31:20Z"
+  },
+  {
+   "seal": 605,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e431m-auditor-diversity-2026-11-27/",
+   "merkle": "f59fe29c3b8b656ee624bb7edb5f66c3b0663371e8e4b27fb7157a86fe6d4cb6",
+   "sealed_at": "2026-11-27T18:09:31Z"
+  },
+  {
+   "seal": 606,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e431n-retrieval-pipeline-2026-11-27/",
+   "merkle": "91a5cef7b9cdefae75091f8a50b945d4e598cb19b3f548d5a2c1f1a942cbabec",
+   "sealed_at": "2026-11-27T18:09:46Z"
+  },
+  {
+   "seal": 607,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e431-t-2026-11-27/",
+   "merkle": "c82ed7c62253dac00a15ce1c8f738f78b6a97aa0ad3b94a377ff2203e26838c8",
+   "sealed_at": "2026-11-27T18:10:08Z"
+  },
+  {
+   "seal": 608,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e432m-audit-budget-2026-11-27/",
+   "merkle": "97d0309afaf312b2e3a9ba552ddd9bf2b62b9c7a6589a19cba8c711ca1fd10b0",
+   "sealed_at": "2026-11-27T18:14:49Z"
+  },
+  {
+   "seal": 609,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e433-e-2026-11-27/",
+   "merkle": "9d9e0d8989d8235feacaa7b1ef5dc06d15adc715aa8fca91cdb293b4903efa2c",
+   "sealed_at": "2026-11-27T18:16:17Z"
+  },
+  {
+   "seal": 610,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e433n-cost-frontier-2026-11-27/",
+   "merkle": "fb09052ed40debfbcda4500b07d6f81db2a90db8e6a4cba87b316faa0a40a2b8",
+   "sealed_at": "2026-11-27T18:30:56Z"
+  },
+  {
+   "seal": 611,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e434m-question-selection-2026-11-27/",
+   "merkle": "6f64b3ba62b2acfd400f26dedb5b0a51e93e691d2de85d02e24f5dedbdf251f8",
+   "sealed_at": "2026-11-27T18:35:02Z"
+  },
+  {
+   "seal": 612,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e435-x-2026-11-27/",
+   "merkle": "02a3f5e2102ae6f784d3afcea33528f1703527d2a4b3f7ad891b90facd003bb6",
+   "sealed_at": "2026-11-27T18:37:02Z"
+  },
+  {
+   "seal": 613,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e436n-rsi-byzantine-carrier-2026-11-27/",
+   "merkle": "69e184dd8adaa95e2629635805a3494ff5c055af6a2ce5cbdb08f5e5a248e298",
+   "sealed_at": "2026-11-27T18:47:35Z"
+  },
+  {
+   "seal": 614,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e436m-answer-binding-2026-11-27/",
+   "merkle": "15249b3407d741f2c29ff5b99e4e8874d565ad3a3dc4fa417f9e9e5cd3dc632b",
+   "sealed_at": "2026-11-27T18:48:13Z"
+  },
+  {
+   "seal": 617,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e438-c-2026-11-27/",
+   "merkle": "959325e522210027df7edb6404e4a8a16dcbfb4e14d45d46ed731e5b21fb76e7",
+   "sealed_at": "2026-11-27T18:53:19Z"
+  },
+  {
+   "seal": 618,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e437m-signed-binding-2026-11-27/",
+   "merkle": "ee05e922534f061d88886a7d9a77941d3ed6f126d4fe9cfa6b4483453a40b822",
+   "sealed_at": "2026-11-27T18:57:36Z"
+  },
+  {
+   "seal": 619,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e437r-lineage-retraction-2026-11-27/",
+   "merkle": "158afbba3522acd8f97b76139fb57980a078b5e38fafc004d9310718d7a6ae6b",
+   "sealed_at": "2026-11-27T18:58:08Z"
+  },
+  {
+   "seal": 620,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e438n-policy-learning-2026-11-27/",
+   "merkle": "c821d2fa87c046c8f182154858f2f3ef24af0e5d5e48907305dad36175f008c9",
+   "sealed_at": "2026-11-27T19:00:40Z"
+  },
+  {
+   "seal": 621,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e439d-governed-collective-correctness-2026-11-27/",
+   "merkle": "5cd8933a3e3e65f3b68dd878ab446d8759719462f9830be5e7671c612ae66c6b",
+   "sealed_at": "2026-11-27T19:05:30Z"
+  },
+  {
+   "seal": 622,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e440n-denial-of-experiment-2026-11-27/",
+   "merkle": "99c0553519765634ee5592f08c1bd568dfce2bb2c1dd1d95b89ea2d85001ab2e",
+   "sealed_at": "2026-11-27T19:07:25Z"
+  },
+  {
+   "seal": 623,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e440-v-2026-11-27/",
+   "merkle": "da6a5d5097995c103f751f99fa8bde2a24605fbd63349abb40b26792d028f2a4",
+   "sealed_at": "2026-11-27T19:07:37Z"
+  },
+  {
+   "seal": 624,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e439r-late-poison-2026-11-27/",
+   "merkle": "b9485efc9b50690cd6b227b258d0f35687db556b9031b89bd1a8704d821db0fd",
+   "sealed_at": "2026-11-27T19:08:26Z"
+  },
+  {
+   "seal": 625,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e432-a-2026-11-27/",
+   "merkle": "4522496b5765bf6ce1627f851cd5d3372f8a4e8823e1e3d09199a3febed2ba3c",
+   "sealed_at": "2026-11-27T19:10:26Z"
+  },
+  {
+   "seal": 626,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e436d-mdd-gate-2026-11-27/",
+   "merkle": "086d30c788d41eacfd46e3f977f85f993238f568b22e81fba87723e5786b20a6",
+   "sealed_at": "2026-11-27T19:13:40Z"
+  },
+  {
+   "seal": 627,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e441m-budgeted-governance-2026-11-27/",
+   "merkle": "648eb4149fbb816cd374f4f1a35d850d66cc12d9c4e848a7ccb9a03ba3957e0b",
+   "sealed_at": "2026-11-27T19:17:26Z"
+  },
+  {
+   "seal": 628,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e442-x-2026-11-27/",
+   "merkle": "739670630c69459dc15e0c039c523853f19d2c56ae5caf991cd6f9ff4ec6e5a1",
+   "sealed_at": "2026-11-27T19:17:54Z"
+  },
+  {
+   "seal": 629,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e441r-semantic-audit-2026-11-27/",
+   "merkle": "cf6845e3c2e8ce2592e299992526a5c9a284284e96e7bb3fa0f7643ff6fe15f8",
+   "sealed_at": "2026-11-27T19:17:56Z"
+  },
+  {
+   "seal": 630,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e442n-audit-randomisation-2026-11-27/",
+   "merkle": "dfaf65cefef118dc50fef304f1f99be2474f24ce74f7b3db209fc01a79bf170e",
+   "sealed_at": "2026-11-27T19:18:48Z"
+  },
+  {
+   "seal": 631,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e443m-measurement-gate-2026-11-27/",
+   "merkle": "e3db95ff40494e5df27a734b5c9c183c98a609c44234dd46fde5f58ad481f562",
+   "sealed_at": "2026-11-27T19:39:17Z"
+  },
+  {
+   "seal": 632,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e444n-audit-independence-2026-11-27/",
+   "merkle": "a806508fb5fa38b072d61b89c19347f04cca2eba166c07ea9ee26746f168900f",
+   "sealed_at": "2026-11-27T19:50:00Z"
+  },
+  {
+   "seal": 633,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e444m-committed-audit-2026-11-27/",
+   "merkle": "9e12e71eaaca8bac74ce28fd55eeac8d496bba13ee5dca67e3c4c60a1d2d55d9",
+   "sealed_at": "2026-11-27T19:50:02Z"
+  },
+  {
+   "seal": 635,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e444r-batch-audit-2026-11-27/",
+   "merkle": "69a77fe61a0194943c00a105a8096430c8c219e46bc63f88b3a8616c96a25acc",
+   "sealed_at": "2026-11-27T19:50:16Z"
+  },
+  {
+   "seal": 636,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e445m-capability-gate-2026-11-27/",
+   "merkle": "bf22a1f50bbd0e7c34a975056535db37119ca99eb545e6d04f41e3a1adc1454d",
+   "sealed_at": "2026-11-27T20:05:40Z"
+  },
+  {
+   "seal": 656,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e446m-paired-resolution-2026-11-27/",
+   "merkle": "e5202cc2f390f4b3604e2f53ffc79c2ad2214e0d31b7d4ec42918718725669d2",
+   "sealed_at": "2026-11-27T20:13:51Z"
+  },
+  {
+   "seal": 657,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e446n-live-sealed-retrieval-2026-11-27/",
+   "merkle": "9da9708e5679cc13f13e4814ddec32ecf52c10e2d83adc6f9c801c017a0aec3b",
+   "sealed_at": "2026-11-27T20:14:55Z"
+  },
+  {
+   "seal": 658,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e446q-replication-audit-arc-2026-11-27/",
+   "merkle": "b3823466200f0b5b4c4f9da24d9f80bf5b5e8b22192b6e12f80aae6467dd1633",
+   "sealed_at": "2026-11-27T20:16:21Z"
+  },
+  {
+   "seal": 660,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e447-r-2026-11-27/",
+   "merkle": "7743e383b846eab5bff243de611a2986f59c5a4b03f416d2f492cc0870b776d8",
+   "sealed_at": "2026-11-27T20:19:25Z"
+  },
+  {
+   "seal": 661,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e447m-endpoint-resolution-2026-11-27/",
+   "merkle": "a678f79356624c787d1a046f549d3e605e6a3cc9499366465e3faf9c4815ceb3",
+   "sealed_at": "2026-11-27T20:27:25Z"
+  },
+  {
+   "seal": 677,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e448n-receipt-not-reexecution-2026-11-27/",
+   "merkle": "6b1d256dd22900eedc57b1bbc8fbe24b54f18d65ffb1ab4b5658d46d6682102c",
+   "sealed_at": "2026-11-27T21:33:24Z"
+  },
+  {
+   "seal": 678,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e448m-procedure-gap-2026-11-27/",
+   "merkle": "b536e75c3d754f9e632f6a375dd7e674511abde993e699094e862a121d360809",
+   "sealed_at": "2026-11-27T21:39:15Z"
+  },
+  {
+   "seal": 681,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e450n-correlated-belief-2026-11-27/",
+   "merkle": "ca089ef90e531e814051edc011906c7b8c83ad797bc56cc0d59797551e41f350",
+   "sealed_at": "2026-11-27T21:46:54Z"
+  },
+  {
+   "seal": 682,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e450m-selection-ledger-2026-11-27/",
+   "merkle": "13d63e9dfc7991f67e7e2d4a779960a43a46bba577025e8b88033c960605d51e",
+   "sealed_at": "2026-11-27T21:48:35Z"
+  },
+  {
+   "seal": 683,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e449q-reviewer-kit-sweep-2026-11-27/",
+   "merkle": "86685fe87a57437b3fee9329e95258dfa447303406855f6f1c6a9b849685df35",
+   "sealed_at": "2026-11-27T21:49:11Z"
+  },
+  {
+   "seal": 685,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e449m-asymmetric-gap-2026-11-27/",
+   "merkle": "a4aa93c6edccc0bd0efea2c488f32d2dacb28a4679a8039d6de82d294fa834d8",
+   "sealed_at": "2026-11-27T21:53:04Z"
+  },
+  {
+   "seal": 686,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e452m-surface-convergence-2026-11-27/",
+   "merkle": "e688650d55be3601d89372caf9eb675c2ba7fd924ac72d2ff8d079fc65b77064",
+   "sealed_at": "2026-11-27T22:29:37Z"
+  },
+  {
+   "seal": 687,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e452n-colony-vote-receipt-2026-11-27/",
+   "merkle": "2864254d23822490d4c9166a4c909f37fa8b09ec4d6e4a71b1774a4be224e87a",
+   "sealed_at": "2026-11-27T22:31:40Z"
+  },
+  {
+   "seal": 704,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e451m-dominant-oracle-2026-11-27/",
+   "merkle": "2b928c0924503bb23adb461a4aed617605676bd2290beedb91d90bd74ad85dcb",
+   "sealed_at": "2026-11-27T22:36:28Z"
+  },
+  {
+   "seal": 705,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e454n-vote-action-binding-2026-11-27/",
+   "merkle": "ff161475d6f3050a03dc280fedd001439488da3f96d6e5deefad70e6cdd49645",
+   "sealed_at": "2026-11-27T22:45:00Z"
+  },
+  {
+   "seal": 709,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/fmr-federated-memory-2026-11-27/",
+   "merkle": "1f3738807f5bd8391c4fbab02465ce5afeff0a4ceb5d0259f2339a46a84fa6ab",
+   "sealed_at": "2026-11-27T23:03:59Z"
+  },
+  {
+   "seal": 723,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/",
+   "merkle": "8f3c318d2779943fc0969e5aed2410f6c31913dd0d6340cc76bfe32908efdee3",
+   "sealed_at": "2026-11-28T12:43:53Z"
+  },
+  {
+   "seal": 724,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/",
+   "merkle": "792c7eca820e175ec3163ca2ccee9eed47176bf24419f69687c122d3d12a16e5",
+   "sealed_at": "2026-11-28T12:44:13Z"
+  },
+  {
+   "seal": 725,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/gmr-governed-mission-receipt-2026-11-28/",
+   "merkle": "9bece4e7ec6ac861f7b8c56103a4aba89cbf7727967237902697be3f2c13edbe",
+   "sealed_at": "2026-11-28T12:46:09Z"
+  },
+  {
+   "seal": 726,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/",
+   "merkle": "110a5618fec927b4bc83bb4644d24e725c497ecb9570016ea27fbbb44be83a38",
+   "sealed_at": "2026-11-28T12:46:11Z"
+  },
+  {
+   "seal": 728,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cmj-colony-merge-2026-11-28/",
+   "merkle": "f5730a9115d779d0d929eb1f6679af5e3df37c6355e22827a788475ada03f574",
+   "sealed_at": "2026-11-28T13:02:45Z"
+  },
+  {
+   "seal": 729,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/",
+   "merkle": "a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+   "sealed_at": "2026-11-28T13:05:29Z"
+  },
+  {
+   "seal": 730,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/amr-anchored-mission-receipt-2026-11-28/",
+   "merkle": "9b34e87130958c58f3b749ddd21390b3e9f0430529e39dc29d11f5e8e7e8c55b",
+   "sealed_at": "2026-11-28T13:08:20Z"
+  },
+  {
+   "seal": 763,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/",
+   "merkle": "bde380a68ffd1f77ba2203cba39081f02790c7b12c56b315696ce18ff55e58ec",
+   "sealed_at": "2026-11-28T13:27:19Z"
+  },
+  {
+   "seal": 764,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/tsm-tombstone-merge-2026-11-28/",
+   "merkle": "160949d66f1321e644a6e5dc36752421a8556560f4b6d597bfda71fe9e85c52e",
+   "sealed_at": "2026-11-28T13:28:54Z"
+  },
+  {
+   "seal": 765,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/",
+   "merkle": "45b1c1c09c5453e6e7ed84359f698aa74cbf46b523ef0079e5c6155449b39d2b",
+   "sealed_at": "2026-11-28T13:29:14Z"
+  },
+  {
+   "seal": 766,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/omr-operational-mission-receipt-2026-11-28/",
+   "merkle": "ff31547657ea480136a7374aaac53c55732441f8091869c5000964c7d2a419cf",
+   "sealed_at": "2026-11-28T13:30:50Z"
+  },
+  {
+   "seal": 767,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/",
+   "merkle": "1077b26cde4775b2c1b1b975bf734f5efb2a6a4d2f580982ff3400a137b80992",
+   "sealed_at": "2026-11-28T13:35:41Z"
+  },
+  {
+   "seal": 768,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/mlr-two-party-ledger-2026-11-28/",
+   "merkle": "f987d0a5a70580c34b7dbaf14d793229ada06c9a1740359b897015a313ad0e91",
+   "sealed_at": "2026-11-28T13:41:14Z"
+  },
+  {
+   "seal": 769,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/oid-organism-integrity-2026-11-28/",
+   "merkle": "5a81de04e1b1935335b396f10e170ca971c1d9d62bc46b1dc1f9efffc2ded8d5",
+   "sealed_at": "2026-11-28T13:41:37Z"
+  },
+  {
+   "seal": 770,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/",
+   "merkle": "e3a96c0207809fdbb37c8952b38d2dc5db9a066b5f188922b0263cfa42f43ee7",
+   "sealed_at": "2026-11-28T13:43:40Z"
+  },
+  {
+   "seal": 771,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rmj-revocation-monotone-2026-11-28/",
+   "merkle": "6b3910bfecf760b076eb8f7df584b2d80cc4ac6eedcfe6883e9519c509f2a47f",
+   "sealed_at": "2026-11-28T13:46:14Z"
+  },
+  {
+   "seal": 772,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/mvc-customer-verifier-2026-11-28/",
+   "merkle": "1d1f5edb365a9cd96061410d9b2ed18fc121f5460c1debe38019e2d2b4073e8e",
+   "sealed_at": "2026-11-28T13:49:32Z"
+  },
+  {
+   "seal": 774,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/",
+   "merkle": "ce607a8107cd0b0af1715fcf281cc4dbcb2df8c42e98c7cd203c918f46f398fa",
+   "sealed_at": "2026-11-28T13:58:28Z"
+  },
+  {
+   "seal": 775,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/",
+   "merkle": "98bf84b489bd4d6825d169786cd5419779cfd43fa2105ab9c496640820ce48d8",
+   "sealed_at": "2026-11-28T14:02:42Z"
+  },
+  {
+   "seal": 776,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/",
+   "merkle": "25338f72aab6f6205d1a4648328e8aa4299edf39ce3e7de2a66448b6a33b3e82",
+   "sealed_at": "2026-11-28T14:12:36Z"
+  },
+  {
+   "seal": 777,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/",
+   "merkle": "c2fbf8b747ae45fce18e86d01115209651679254e339364a7c377f862ed88c8e",
+   "sealed_at": "2026-11-28T14:38:38Z"
+  },
+  {
+   "seal": 778,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/",
+   "merkle": "24b95903dada9277c117002ef65bed7aeaac5d9aa21ac3b8323a412f0b6af2fe",
+   "sealed_at": "2026-11-28T14:40:10Z"
+  },
+  {
+   "seal": 779,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/",
+   "merkle": "4735349f07965459d7b58bec7d8feb5bcfbc7b6ce5f19bca56cdfdc4dc33ec45",
+   "sealed_at": "2026-11-28T14:41:14Z"
+  },
+  {
+   "seal": 781,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/",
+   "merkle": "a84582dc110b641fa1e845ad048f2cd5b5f7416fae5b2c93404b805ac9d19908",
+   "sealed_at": "2026-11-28T14:55:23Z"
+  },
+  {
+   "seal": 782,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/",
+   "merkle": "b8912f542cdb606a257a03a31a2a3d384b1962d44b7f03cf295952a016da514b",
+   "sealed_at": "2026-11-28T15:06:43Z"
+  },
+  {
+   "seal": 784,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/",
+   "merkle": "93f46e9f566275b89ac957bc0a5f88436d7d9e6df60433ddaa1da8a8c6a88ac0",
+   "sealed_at": "2026-11-28T15:14:54Z"
+  },
+  {
+   "seal": 785,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/",
+   "merkle": "0ea8ff1ff0719e417694739ec2417ce2a7bf419a662511531f0471f3688ccd3b",
+   "sealed_at": "2026-11-28T15:19:39Z"
+  },
+  {
+   "seal": 786,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/",
+   "merkle": "aef94bb5bfffc11be3e6985644726507bf0220f336b96378c85f2a2a1be81908",
+   "sealed_at": "2026-11-28T15:19:55Z"
+  },
+  {
+   "seal": 787,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e463-selective-action-2026-11-28/",
+   "merkle": "2654a6c705649921a1752b7f66a3e1216b8cb0a0bbfa0c7e8df0957b91465c32",
+   "sealed_at": "2026-11-28T15:21:13Z"
+  },
+  {
+   "seal": 788,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/",
+   "merkle": "a01d0377148b4d46de24a97c793a74bde5e68f852dd63bd6b950c31ba3a5e96b",
+   "sealed_at": "2026-11-28T15:25:56Z"
+  },
+  {
+   "seal": 789,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/csg-curriculum-supply-2026-11-28/",
+   "merkle": "d4cf24ccebbb26929d110e14b015266b8f51f2a2a42799c4091240203dc212e2",
+   "sealed_at": "2026-11-28T15:30:18Z"
+  },
+  {
+   "seal": 791,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/",
+   "merkle": "5f287ab92412b04212471bc2c40baf5cf41c9d28cf96ca5685e5b5026bcf9001",
+   "sealed_at": "2026-11-28T16:29:13Z"
+  },
+  {
+   "seal": 792,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/",
+   "merkle": "6ce0a83c57c5723a9417ca9898b419148f7a8c9a2f8b0749d9177019b13c992f",
+   "sealed_at": "2026-11-28T16:30:45Z"
+  },
+  {
+   "seal": 793,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cga-curriculum-admission-2026-11-28/",
+   "merkle": "3f3e7c8c5166641f5152462043231c0de099d27af0e575ad6633f860c3a24d36",
+   "sealed_at": "2026-11-28T16:33:37Z"
+  },
+  {
+   "seal": 794,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/",
+   "merkle": "d2e152bc62fd0ee72e682abc103329bd702db55dd65838d7a6f44708c6845982",
+   "sealed_at": "2026-11-28T16:34:25Z"
+  },
+  {
+   "seal": 795,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/",
+   "merkle": "a3fe72fa551749682f56c5ecc1084e35d6ae07d17a9bc55622c7ee8e59b789d8",
+   "sealed_at": "2026-11-28T16:34:32Z"
+  },
+  {
+   "seal": 801,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/",
+   "merkle": "13808b7d8c3aedeae539fc570bb50b33a225db989eea6fdaf2fa95761c47ea6a",
+   "sealed_at": "2026-11-28T19:20:33Z"
+  },
+  {
+   "seal": 802,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/",
+   "merkle": "57e75dc630711d94f2489b99ce5561f698d3ba2a9e8d486fdd85d9fb54908039",
+   "sealed_at": "2026-11-28T19:21:04Z"
+  },
+  {
+   "seal": 803,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/",
+   "merkle": "94de42eea2ac3a9e56373d5b7650d15b9315a7424a1a8ff08c80daf2d25fb768",
+   "sealed_at": "2026-11-28T19:25:19Z"
+  },
+  {
+   "seal": 804,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/",
+   "merkle": "4a589930c8b1dbf9c6e8d0c37b3c4315ea7eeb83b73794f3f51eef29bc3bac51",
+   "sealed_at": "2026-11-28T19:25:59Z"
+  },
+  {
+   "seal": 805,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/",
+   "merkle": "6ad0cd322db58f1eed882e327909b9969fcb95b95210472841ce31caab42a759",
+   "sealed_at": "2026-11-28T19:49:33Z"
+  },
+  {
+   "seal": 807,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/evd-evaluation-cache-2026-11-28/",
+   "merkle": "cd40bafafa49a1d8c667fbcf93bb0ceb4d1a93e10d241b9950fcfae6c0ed7a88",
+   "sealed_at": "2026-11-28T19:53:46Z"
+  },
+  {
+   "seal": 808,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/sib-provenance-vote-2026-11-28/",
+   "merkle": "e46a1205ee8f1175424a7062d959964ede1e581bdf1211b114f6ec48b15086b4",
+   "sealed_at": "2026-11-28T20:09:35Z"
+  },
+  {
+   "seal": 809,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/",
+   "merkle": "1e21b3aecca23fd1c14f540f1726be14ab07af437fb6c76df4ce2f6fadb65a75",
+   "sealed_at": "2026-11-28T20:12:24Z"
+  },
+  {
+   "seal": 810,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/",
+   "merkle": "f2a64f445debd7f5034a682681091834fd17e563afff745e70f1031d4373714c",
+   "sealed_at": "2026-11-28T20:13:20Z"
+  },
+  {
+   "seal": 811,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/",
+   "merkle": "57bb4a084da09cf86da6a6d8fc1a9bbd3ff4be788bd0533597070de5602be20d",
+   "sealed_at": "2026-11-28T20:22:07Z"
+  },
+  {
+   "seal": 812,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/",
+   "merkle": "d7e97949c6c7bdc353bba0b811e368d8633bba0d6e3e7163df52a7e9fe986f52",
+   "sealed_at": "2026-11-28T20:22:47Z"
+  },
+  {
+   "seal": 813,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cba-confirmation-allocation-2026-11-28/",
+   "merkle": "2f0a8566097d5a4dab73811b504523728347ce76334d2cce564f350cff66bc08",
+   "sealed_at": "2026-11-28T20:28:04Z"
+  },
+  {
+   "seal": 814,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/exs-experiment-set-2026-11-28/",
+   "merkle": "0af42b68f2ce39943d7927dfe896be749b1ee568e24ff63831f329841e7dad25",
+   "sealed_at": "2026-11-28T20:31:34Z"
+  },
+  {
+   "seal": 816,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/reg-denominator-2026-11-28/",
+   "merkle": "24f1f342157429dac245e5366f52391c78dc00ec4e417dfd5a9148f44267b974",
+   "sealed_at": "2026-11-28T20:54:33Z"
+  },
+  {
+   "seal": 817,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/",
+   "merkle": "6f8d5e64b70419401b460d6887ede5973d41fdf1e2072c2d766ac0aa07a96907",
+   "sealed_at": "2026-11-28T20:56:43Z"
+  },
+  {
+   "seal": 818,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cfi-conformal-forecast-2026-11-29/",
+   "merkle": "145c4a86a78300266c8c406ec639d1a4d79181be2567a5f6b6200d8f05bc8c5a",
+   "sealed_at": "2026-11-28T20:57:00Z"
+  },
+  {
+   "seal": 819,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/trb-tiebreak-capture-2026-11-28/",
+   "merkle": "86456c42ed70a0bd580808bc31dee92ff6617178020fa1bb05378964854b6b64",
+   "sealed_at": "2026-11-28T21:04:20Z"
+  },
+  {
+   "seal": 820,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/ada-adaptive-conformal-2026-11-29/",
+   "merkle": "43c28d36eeb024fd43ddacb5b8d5f2813c1923be70e55944b80dcae472406009",
+   "sealed_at": "2026-11-28T21:15:37Z"
+  },
+  {
+   "seal": 821,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rfl-retrieval-flood-2026-11-28/",
+   "merkle": "773ea592ebcb604a42169edcb257003dab0fa1159f9cd3b19db02e0e04d1d3cb",
+   "sealed_at": "2026-11-28T21:18:11Z"
+  },
+  {
+   "seal": 822,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e470-gma-assurance-certificate-2026-11-29/",
+   "merkle": "ebfd72a062fbc27de4e5f82a7a02fd2e73c4ee52fc1dde38b70e9a812aa29e53",
+   "sealed_at": "2026-11-28T21:18:56Z"
+  },
+  {
+   "seal": 823,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/man-trial-manifest-2026-11-29/",
+   "merkle": "cd004503a3d1306106e140bee07d6b764b5c209af23187ccd84849f38732ce92",
+   "sealed_at": "2026-11-28T21:21:25Z"
+  },
+  {
+   "seal": 824,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/prm-provenance-market-2026-11-28/",
+   "merkle": "93bf18afc4f5826f89ddc903a8fd2f04e2a1e1775f451c6d0e5f9eaa839547dc",
+   "sealed_at": "2026-11-28T21:23:16Z"
+  },
+  {
+   "seal": 826,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/",
+   "merkle": "c982ca6f70c059b1a4fc6c3da0e88c2d5c417603c1813f543256741b0b3fc7c2",
+   "sealed_at": "2026-11-28T21:41:16Z"
+  },
+  {
+   "seal": 827,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/dst-distinct-complete-2026-11-28/",
+   "merkle": "4b7d7524171fb47a9c4c6f33091bc7ad6919dc27740be49f8a0fe9762d98f977",
+   "sealed_at": "2026-11-28T21:42:39Z"
+  },
+  {
+   "seal": 829,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rbc-robust-conformal-2026-11-29/",
+   "merkle": "885e1560a7124c2e35055f5135a7e696c9c4a88f9db975c80ab1eecb47982b5a",
+   "sealed_at": "2026-11-28T21:53:00Z"
+  },
+  {
+   "seal": 830,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/pcg-proxy-constraint-2026-11-28/",
+   "merkle": "28483b82a5b6d9e900b0c55c215985365b71f9c2c4adb8d011e953de377774ed",
+   "sealed_at": "2026-11-28T21:53:51Z"
+  },
+  {
+   "seal": 831,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/imb-input-manifest-2026-11-29/",
+   "merkle": "59c166743892ed620bcceb58514dac839ea5e9fd507d17eb022ac7feae7d5e1f",
+   "sealed_at": "2026-11-28T21:58:38Z"
+  },
+  {
+   "seal": 832,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e472-gmx-certificate-succession-2026-11-29/",
+   "merkle": "c77198bf9fa5414a24ea36e41fc938a1d494f6c0b17cc324678aaf41b7f1575e",
+   "sealed_at": "2026-11-28T22:02:41Z"
+  },
+  {
+   "seal": 833,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rcp-run-passport-2026-11-28/",
+   "merkle": "222177d89055152b8d11cb0991509a5ff511591303a4f604296970c596a68613",
+   "sealed_at": "2026-11-28T22:04:27Z"
+  },
+  {
+   "seal": 834,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e473-gbx-succession-verifier-2026-11-29/",
+   "merkle": "11ec318dbf7fb58aabf968d872441eebe02fc5175fb6b7957ca6a449ee32ad12",
+   "sealed_at": "2026-11-28T22:13:21Z"
+  },
+  {
+   "seal": 835,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/gbd-global-registry-2026-11-28/",
+   "merkle": "5563be9da1ca8bda01ee8cad5aad7f85b3c0fc5fb481696e4f7e083c265a834e",
+   "sealed_at": "2026-11-28T22:18:36Z"
+  },
+  {
+   "seal": 836,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/vwt-value-weight-2026-11-29/",
+   "merkle": "e0627d85e6ac9ed0e6663cc53eef956b69df93a78faecec1e2b48f3b42533443",
+   "sealed_at": "2026-11-28T22:19:37Z"
+  },
+  {
+   "seal": 837,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/fdc-forecast-docket-2026-11-29/",
+   "merkle": "4a6d395880181b88ac073ed889c8174fc921a088e77d3276a7a607253406046f",
+   "sealed_at": "2026-11-28T22:20:11Z"
+  },
+  {
+   "seal": 838,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/gmy-assurance-succession-2026-11-29/",
+   "merkle": "5300a26c35eca9c80c8d6e62b8991d21ff0923a108219b6fa5ee1f06fe087c2d",
+   "sealed_at": "2026-11-28T22:21:54Z"
+  },
+  {
+   "seal": 839,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e474-vbi-value-of-information-2026-11-29/",
+   "merkle": "63551e303e0191d0bf4db20e49cf8596de9736409bab171ec499814e537170f6",
+   "sealed_at": "2026-11-28T22:23:13Z"
+  },
+  {
+   "seal": 841,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/pri-priority-anchor-2026-11-29/",
+   "merkle": "dc1216ec3bbd445f4cfcce8f07bb255647ef0c2a09c0fe43aaf3c742dc69de03",
+   "sealed_at": "2026-11-28T22:27:49Z"
+  },
+  {
+   "seal": 844,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/e475-pvr-partial-verification-2026-11-29/",
+   "merkle": "b60155e8cbcca65901192bc5695e21a84f15ba8604148ad807de1e35050cd4e8",
+   "sealed_at": "2026-11-28T22:34:07Z"
+  },
+  {
+   "seal": 845,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cev-evaluator-quorum-2026-11-29/",
+   "merkle": "0eafe1cc480f1a96b26bc2a18d4623661aa879ff08872bb0fd7b02a438c1359b",
+   "sealed_at": "2026-11-28T22:34:19Z"
+  },
+  {
+   "seal": 846,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rvp-reviewer-packet-2026-11-29/",
+   "merkle": "03bcf02487ef82947c751bcdbba11f3caa8c0e14a4f3cae74ab1dda3da1361ed",
+   "sealed_at": "2026-11-28T22:34:20Z"
+  },
+  {
+   "seal": 847,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/qrg-quorum-registry-2026-11-28/",
+   "merkle": "a24933568066c52e6a2ce53378cb1099f2e4e23256a017a79e1c6aa0a426bb39",
+   "sealed_at": "2026-11-28T22:39:24Z"
+  },
+  {
+   "seal": 849,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/sap-standing-approval-2026-11-29/",
+   "merkle": "c5605825e381ffb86e57408a289daabbe4e239bc627fe6e2910c8d4c2caf254b",
+   "sealed_at": "2026-11-28T22:42:22Z"
+  },
+  {
+   "seal": 851,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/gmz-assurance-succession-2026-11-29/",
+   "merkle": "29f7bae6163c6a3f8973eb258a5e514fae58b1f5f8f1758c6d6da3dd21263730",
+   "sealed_at": "2026-11-28T22:51:37Z"
+  },
+  {
+   "seal": 852,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/lse-registry-lease-2026-11-28/",
+   "merkle": "9ee234c9228b54c0680d04f5fe1eeb229731003b818b6d04df641f72bbcb3c85",
+   "sealed_at": "2026-11-28T22:53:40Z"
+  },
+  {
+   "seal": 853,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rhv-review-value-2026-11-29/",
+   "merkle": "4f9b3d4f7c403b52825a990884a9e166f3667caa9bf7d6636c739c3dcda50836",
+   "sealed_at": "2026-11-28T22:55:50Z"
+  },
+  {
+   "seal": 854,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/real-workload-sklearn-secret-scan-2026-11-29/",
+   "merkle": "d192a380b19cc97ee8591cc9af8b60aed69f54cde899961a484d756f5fbef23c",
+   "sealed_at": "2026-11-28T22:55:56Z"
+  },
+  {
+   "seal": 855,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/real-governed-workload-2026-11-29/",
+   "merkle": "b13e066e0d865bb85fc4aaba3e30f5de4e842b0a4db8a95aa1baa8207fc36347",
+   "sealed_at": "2026-11-28T22:56:32Z"
+  },
+  {
+   "seal": 859,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/cust-customer-harness-2026-11-29/",
+   "merkle": "3c220cf90639e397c20353c964b6278dedc8d46b9683d8fb58df266dba4703d8",
+   "sealed_at": "2026-11-28T23:05:50Z"
+  },
+  {
+   "seal": 862,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/rwm-real-workload-2026-11-29/",
+   "merkle": "8ec2f53241fe303c8d7eed07237ed9ccd10deb9124906267714a66f31ca9def2",
+   "sealed_at": "2026-11-28T23:13:10Z"
+  },
+  {
+   "seal": 863,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/real-precision-repair-2026-11-29/",
+   "merkle": "118723394534bf08e6fb8d9e2d219a20663d076855cf5b536fecb3c3b2c69ce7",
+   "sealed_at": "2026-11-28T23:14:08Z"
+  },
+  {
+   "seal": 864,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/scope-signed-call-2026-11-29/",
+   "merkle": "29bdf9cdb68af54e8f609e056f494b138a529f3eebceb7ca3f9363335e887840",
+   "sealed_at": "2026-11-28T23:22:17Z"
+  },
+  {
+   "seal": 865,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/real-memory-multi-agent-2026-11-29/",
+   "merkle": "4a48132a2734cf05cb64e9caba07ee180c3fdf7f27df5f6bcde257649a0a4f2f",
+   "sealed_at": "2026-11-28T23:32:03Z"
+  },
+  {
+   "seal": 866,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/trg-triage-2026-11-29/",
+   "merkle": "3be0f673d51f81bcd2df978494e4b7f025cc3b3d565a8456e0da244771fe73d8",
+   "sealed_at": "2026-11-28T23:32:04Z"
+  },
+  {
+   "seal": 868,
+   "verdict": "ALLOWED",
+   "bundle": "https://clawx.click/evidence/ccm-concurrent-claim-memory-2026-11-29/",
+   "merkle": "aaac3b6e7b9b6249e7ea19bd8994f538df8fff25cba3c1c156fca0e88658da2e",
+   "sealed_at": "2026-11-28T23:45:00Z"
+  }
+ ]
+}

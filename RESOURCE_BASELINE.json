@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.frontier.resource-baseline.v1",
+ "generated_at": "2026-11-29T00:04:02Z",
+ "cpus": 8,
+ "mem_total_gb": 30.3,
+ "disk_used_pct": "76%",
+ "gpu": false,
+ "running_cain_services": "18",
+ "paid_api": "one budget proxy (e89, ceiling $3) exists; no new paid calls authorised by this mission",
+ "model_calls_this_phase": 0
+}

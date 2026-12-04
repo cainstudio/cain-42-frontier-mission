@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.frontier.capability-inventory.v1",
+ "generated_at": "2026-11-29T00:04:02Z",
+ "head": "b4f7adbd81b37b230d07e8f36d8e660c30bf2a78",
+ "method": "keyword mapping of rsi-claims.json entries to the mission's seven engines; a claim may map to several engines; heuristic, not a judgment of quality",
+ "claims_total": 395,
+ "claims_by_status": {
+  "SUPPORTED": 265,
+  "SELF_ASSESSED": 3,
+  "NEGATIVE": 86,
+  "PARTIAL": 38,
+  "AWAITING": 3
+ },
+ "engines": {
+  "E2_open_world_discovery": {
+   "SUPPORTED": 33,
+   "NEGATIVE": 10,
+   "PARTIAL": 5,
+   "AWAITING": 1
+  },
+  "E3_continual_learning": {
+   "SUPPORTED": 83,
+   "PARTIAL": 15,
+   "NEGATIVE": 15
+  },
+  "E4_rsi": {
+   "SUPPORTED": 98,
+   "SELF_ASSESSED": 1,
+   "NEGATIVE": 36,
+   "PARTIAL": 19,
+   "AWAITING": 1
+  },
+  "E5_collective": {
+   "SUPPORTED": 88,
+   "NEGATIVE": 14,
+   "PARTIAL": 12,
+   "SELF_ASSESSED": 1,
+   "AWAITING": 1
+  },
+  "E7_persistent_memory": {
+   "SUPPORTED": 71,
+   "PARTIAL": 7,
+   "NEGATIVE": 5
+  },
+  "E6_truth_evaluation": {
+   "SELF_ASSESSED": 3,
+   "SUPPORTED": 148,
+   "NEGATIVE": 61,
+   "AWAITING": 3,
+   "PARTIAL": 20
+  },
+  "E1_world_model_causal": {
+   "SUPPORTED": 66,
+   "NEGATIVE": 29,
+   "PARTIAL": 15,
+   "AWAITING": 1
+  }
+ },
+ "claims_on_real_non_constructed_data": [
+  "C-RWM",
+  "C-REAL",
+  "C-REALSCAN",
+  "C-RPS",
+  "C-RMA"
+ ],
+ "claims_with_constructed_limit": 279,
+ "claims_stating_no_external_reviewer": 315,
+ "external_reproductions_completed": 0,
+ "rsi_record_rows": 39,
+ "rsi_summary": "39 self-improvement experiments published; bounded positive results in E95, E129, E135, E157, E166, SMF \u2014 the governed-memory frontier law; the self-modifying research agent (E145\u2013E147) has not shown a gain that clears its preregistered test."
+}

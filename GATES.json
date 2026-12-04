@@ -1,0 +1,94 @@
+{
+ "schema": "cain42.frontier.gates.v2",
+ "generated_at": "2026-11-29T01:22:57Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "gates": {
+  "G1_baseline_reconstructed": {
+   "status": "PASS",
+   "basis": "docs/frontier-mission/ACTUAL_SYSTEM_BASELINE.md + artifacts/frontier-mission",
+   "evidence": null
+  },
+  "G2_world_model_improvement": {
+   "status": "NOT_TESTABLE",
+   "basis": "no world-model experiment run in this mission",
+   "evidence": null
+  },
+  "G3_causal_discovery": {
+   "status": "PARTIAL",
+   "basis": "prior E109/E110 bounded results, not re-run at this head",
+   "evidence": null
+  },
+  "G4_open_world_question_discovery": {
+   "status": "NOT_TESTABLE",
+   "basis": "FRJ evaluates decisions over experimenter-fixed questions; autonomous question generation was not tested and is not claimed",
+   "evidence": null
+  },
+  "G5_capability_acquisition": {
+   "status": "PARTIAL",
+   "basis": "CLR acquires and retains a predictor on a real stream; this is memory-policy capability, not a new general capability",
+   "evidence": null
+  },
+  "G6_non_identity_transfer": {
+   "status": "PARTIAL",
+   "basis": "GTX transfers weights across 8 real hosts and two day pairs, replicated; same task family, so not cross-domain transfer",
+   "evidence": "clawx.click/evidence/gtx-governed-transfer-2026-11-29/"
+  },
+  "G7_continual_learning_retention": {
+   "status": "PASS",
+   "basis": "CLR: retention 0.758/0.770 vs latest-day 0.534/0.532 and decay 0.551/0.558 on real traffic",
+   "evidence": "clawx.click/evidence/clr-continual-governed-memory-2026-11-29/"
+  },
+  "G8_collective_advantage": {
+   "status": "FAIL",
+   "basis": "no advantage over an equal-content pooled learner: CLR VERIFIED equals POOLED exactly; prior E425-L parity reproduced in spirit",
+   "evidence": null
+  },
+  "G9_first_order_rsi": {
+   "status": "PARTIAL",
+   "basis": "prior bounded positives E129/E135/E172, not re-run; MSR in progress",
+   "evidence": null
+  },
+  "G10_second_order_rsi": {
+   "status": "NOT_TESTABLE",
+   "basis": "MSR built 10/16 metadev tables at report time; no sealed meta-search result exists",
+   "evidence": null
+  },
+  "G11_multigeneration_replication": {
+   "status": "NOT_TESTABLE",
+   "basis": "MSR generation 2 not reached",
+   "evidence": null
+  },
+  "G12_research_judgment": {
+   "status": "PASS",
+   "basis": "FRJ: value-of-information + stop beats never/random/every fixed selector with paired CIs on both salts",
+   "evidence": "clawx.click/evidence/frj-research-judgment-2026-11-29/"
+  },
+  "G13_evaluator_integrity": {
+   "status": "PARTIAL",
+   "basis": "standalone verifiers + tamper suites on CLR/GTX/FRJ; same team wrote candidate and evaluator",
+   "evidence": null
+  },
+  "G14_independent_reproducibility": {
+   "status": "BLOCKED",
+   "basis": "0 external reproductions; RVP reviewer packet is READY_FOR_EXTERNAL_REPRODUCTION only",
+   "evidence": null
+  },
+  "G15_omega_mcpgate_governance": {
+   "status": "PARTIAL",
+   "basis": "CLR/GTX exercised the production interceptor with single-use JIT, revocation-style refresh and memory-no-authority on loopback; not the deployed cluster",
+   "evidence": null
+  },
+  "G16_public_evidence_consistency": {
+   "status": "PASS",
+   "basis": "51/51 checks across 4 surfaces for CLR/GTX/FRJ; legacy records outside this scope not audited",
+   "evidence": "artifacts/frontier-mission/PUBLIC_EVIDENCE_CONSISTENCY.json"
+  }
+ },
+ "counts": {
+  "PASS": 4,
+  "PARTIAL": 6,
+  "FAIL": 1,
+  "NOT_TESTABLE": 4,
+  "BLOCKED": 1
+ }
+}
